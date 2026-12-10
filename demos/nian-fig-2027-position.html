@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>2027 年一方应用承接什么、要做到什么</title>
+<style>
+@font-face { font-family: "MiSans"; font-weight: 400; src: local("MiSans Regular"), local("MiSans-Regular"); }
+@font-face { font-family: "MiSans"; font-weight: 500; src: local("MiSans Medium"), local("MiSans-Medium"); }
+@font-face { font-family: "MiSans"; font-weight: 700; src: local("MiSans Bold"), local("MiSans-Bold"); }
+:root { --blue:#2f6bff; --blue-soft:#f3f6ff; --blue-line:#d9e3ff; --ink:#1f2329; --ink-2:#4e5969; --ink-3:#8f959e; --card:#f7f8fa; --line:#e5e6eb; }
+* { box-sizing:border-box; margin:0; padding:0; }
+body { background:#fff; font-family:MiSans,"PingFang SC",sans-serif; color:var(--ink); -webkit-font-smoothing:antialiased; }
+#page { width:1280px; padding:48px 56px 50px; background:#fff; }
+h1 { font-size:36px; font-weight:700; line-height:1.3; white-space:nowrap; }
+.sub { margin-top:10px; font-size:19px; line-height:1.5; color:var(--ink-2); white-space:nowrap; }
+.rule { margin-top:22px; height:2px; background:var(--blue); opacity:.8; }
+.lbl { margin-top:28px; font-size:17px; font-weight:700; color:var(--ink-2); letter-spacing:1px; }
+.note { margin-top:18px; font-size:14px; line-height:1.5; color:var(--ink-3); }
+.pill { display:inline-block; font-size:14px; font-weight:500; color:var(--blue); background:#fff; border:1.5px solid var(--blue); border-radius:999px; padding:1px 10px; white-space:nowrap; }
+.chip { display:inline-block; font-size:13px; color:var(--ink-2); background:#fff; border:1px solid var(--line); border-radius:6px; padding:2px 8px; white-space:nowrap; }
+.nw { white-space:nowrap; }
+.gray { color:var(--ink-3); }
+.cards { display:grid; column-gap:16px; margin-top:12px; }
+.card { display:grid; grid-template-rows:subgrid; background:var(--card); border:1px solid transparent; border-radius:14px; padding:20px 22px 18px; }
+.card.key { background:var(--blue-soft); border:1px solid var(--blue-line); }
+.ct { font-size:22px; font-weight:700; }
+.line { font-size:16px; line-height:1.55; }
+.line + .line { margin-top:6px; }
+.k { font-size:14px; font-weight:500; color:var(--ink-3); }
+
+.layers { margin-top:26px; display:grid; grid-template-columns:132px 1fr; row-gap:14px; column-gap:16px; }
+.ln-name { font-size:16px; font-weight:700; color:var(--ink-2); display:flex; align-items:center; }
+.lay { border:1.5px dashed var(--blue-line); border-radius:14px; padding:14px 16px; display:grid; gap:12px; }
+.lay.goal2 { border:1px solid var(--blue-line); background:var(--blue-soft); border-style:solid; }
+.lay .box { background:var(--card); border-radius:10px; padding:12px 14px; }
+.lay.goal2 .box { background:#fff; }
+.box .t { font-size:16px; font-weight:700; white-space:nowrap; }
+.box .d { margin-top:4px; font-size:14px; color:var(--ink-2); white-space:nowrap; }
+.grp { font-size:12px; color:var(--ink-3); margin-bottom:-4px; grid-column:1/-1; }
+.dev { margin-top:16px; display:flex; gap:10px; justify-content:center; }
+.dev .chip { font-size:14px; padding:4px 14px; }
+</style></head>
+<body><div id="page">
+<h1>2027 年一方应用承接什么、要做到什么</h1>
+<div class="sub">承接 OS5「稳定流畅、易用贴心」和 AI 赛道「做深一方体验」，三年做到横测满意度第一</div>
+<div class="rule"></div>
+
+<div class="layers">
+  <div class="ln-name">目标</div>
+  <div class="lay goal2" style="grid-template-columns:repeat(2,1fr)"><div class="box"><div class="t">三年：横测满意度第一</div><div class="d">现在 6 家厂商里排最后</div></div><div class="box"><div class="t">2027：设置、日历、天气前进两位</div><div class="d">电话前进一位，其余应用不下滑</div></div></div>
+  <div class="ln-name">用户得到什么</div>
+  <div class="lay " style="grid-template-columns:repeat(4,1fr)"><div class="box"><div class="t">每天用的不出错</div><div class="d">闹钟、提醒、换机</div></div><div class="box"><div class="t">找得到、少打扰</div><div class="d">设置一句话就能找到</div></div><div class="box"><div class="t">事情来找用户</div><div class="d">行程自动进日历、按时提醒</div></div><div class="box"><div class="t">门店能上手试</div><div class="d">每款新品都有互动演示</div></div></div>
+  <div class="ln-name">超级小爱调用</div>
+  <div class="lay " style="grid-template-columns:repeat(3,1fr)"><div class="grp nw">承接 AI 赛道：个人管家、设备管家两个一方 Agent</div><div class="box"><div class="t">日程出行 Agent</div><div class="d">车票、快递自动进日历</div></div><div class="box"><div class="t">通讯 Agent</div><div class="d">通话摘要、陌生来电识别</div></div><div class="box"><div class="t">设备管理 Agent</div><div class="d">一句话找设置、问用法</div></div></div>
+  <div class="ln-name">一方应用能力</div>
+  <div class="lay " style="grid-template-columns:repeat(4,1fr)"><div class="grp nw">能力都做成小爱能直接调用的服务</div><div class="box"><div class="t">日程出行</div><div class="d">日历、天气、时钟、出行助手</div></div><div class="box"><div class="t">通讯</div><div class="d">电话、短信、联系人</div></div><div class="box"><div class="t">设备管理</div><div class="d">设置、换机</div></div><div class="box"><div class="t">门店体验</div><div class="d">MiShow 演示</div></div></div>
+  <div class="ln-name">基础体验</div>
+  <div class="lay " style="grid-template-columns:repeat(4,1fr)"><div class="grp nw">承接 OS5「稳定流畅」：中低端和海外跟高端一样</div><div class="box"><div class="t">流畅</div><div class="d">中低端跟高端一样</div></div><div class="box"><div class="t">内存</div><div class="d">AI 服务每个降 5–10MB</div></div><div class="box"><div class="t">稳定</div><div class="d">高负载 ANR 清零</div></div><div class="box"><div class="t">换机和升级</div><div class="d">换机数据接入率 90%</div></div></div>
+</div>
+<div class="dev"><span class="chip">手机</span><span class="chip">Pad</span><span class="chip">手表</span><span class="chip">车机</span><span class="chip">门店演示机</span></div>
+
+</div></body></html>

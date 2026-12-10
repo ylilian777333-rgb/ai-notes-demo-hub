@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>这一年沉淀了什么、哪里没做好</title>
+<style>
+@font-face { font-family: "MiSans"; font-weight: 400; src: local("MiSans Regular"), local("MiSans-Regular"); }
+@font-face { font-family: "MiSans"; font-weight: 500; src: local("MiSans Medium"), local("MiSans-Medium"); }
+@font-face { font-family: "MiSans"; font-weight: 700; src: local("MiSans Bold"), local("MiSans-Bold"); }
+:root { --blue:#2f6bff; --blue-soft:#f3f6ff; --blue-line:#d9e3ff; --ink:#1f2329; --ink-2:#4e5969; --ink-3:#8f959e; --card:#f7f8fa; --line:#e5e6eb; }
+* { box-sizing:border-box; margin:0; padding:0; }
+body { background:#fff; font-family:MiSans,"PingFang SC",sans-serif; color:var(--ink); -webkit-font-smoothing:antialiased; }
+#page { width:1280px; padding:48px 56px 50px; background:#fff; }
+h1 { font-size:36px; font-weight:700; line-height:1.3; white-space:nowrap; }
+.sub { margin-top:10px; font-size:19px; line-height:1.5; color:var(--ink-2); white-space:nowrap; }
+.rule { margin-top:22px; height:2px; background:var(--blue); opacity:.8; }
+.lbl { margin-top:28px; font-size:17px; font-weight:700; color:var(--ink-2); letter-spacing:1px; }
+.note { margin-top:18px; font-size:14px; line-height:1.5; color:var(--ink-3); }
+.pill { display:inline-block; font-size:14px; font-weight:500; color:var(--blue); background:#fff; border:1.5px solid var(--blue); border-radius:999px; padding:1px 10px; white-space:nowrap; }
+.chip { display:inline-block; font-size:13px; color:var(--ink-2); background:#fff; border:1px solid var(--line); border-radius:6px; padding:2px 8px; white-space:nowrap; }
+.nw { white-space:nowrap; }
+.gray { color:var(--ink-3); }
+.cards { display:grid; column-gap:16px; margin-top:12px; }
+.card { display:grid; grid-template-rows:subgrid; background:var(--card); border:1px solid transparent; border-radius:14px; padding:20px 22px 18px; }
+.card.key { background:var(--blue-soft); border:1px solid var(--blue-line); }
+.ct { font-size:22px; font-weight:700; }
+.line { font-size:16px; line-height:1.55; }
+.line + .line { margin-top:6px; }
+.k { font-size:14px; font-weight:500; color:var(--ink-3); }
+
+.card .ct { font-size:20px; }
+.card .ln { margin-top:12px; }
+.card .ln .line { font-size:16px; }
+.card .fix { margin-top:10px; font-size:15px; color:var(--blue); }
+</style></head>
+<body><div id="page">
+<h1>这一年沉淀了什么、哪里没做好</h1>
+<div class="sub">做成的事都沉淀成了流程、规则和工作机制；没做好的三处，都是事前没把关</div>
+<div class="rule"></div>
+
+<div class="lbl">沉淀下来，明年直接复用</div>
+<div class="cards" data-grp="g" style="grid-template-columns:repeat(3,1fr); grid-template-rows:auto auto 1fr;"><div class="card key" style="grid-row:span 3">
+  <div class="ct nw" data-row="1">沉淀成流程</div>
+  <div class="line gray" data-row="2" style="margin-top:6px">查卡顿和发版都按固定流程走</div>
+  <div class="ln" data-row="3"><div class="line nw">查卡顿：AI 分析加人工复核</div><div class="line nw">发版：快慢两条节奏加四道质量关</div></div>
+</div><div class="card key" style="grid-row:span 3">
+  <div class="ct nw" data-row="1">沉淀成规则和模板</div>
+  <div class="line gray" data-row="2" style="margin-top:6px">新页面、新品演示照着做</div>
+  <div class="ln" data-row="3"><div class="line nw">美学规则：已用到 OS5 首页</div><div class="line nw">门店模板：可穿戴共用一套</div></div>
+</div><div class="card key" style="grid-row:span 3">
+  <div class="ct nw" data-row="1">沉淀成工作机制</div>
+  <div class="line gray" data-row="2" style="margin-top:6px">调研、定方案、研发把关有了固定做法</div>
+  <div class="ln" data-row="3"><div class="line nw">先出 Demo 再调研，再定方案</div><div class="line nw">AI 先做、人来把关</div></div>
+</div></div>
+<div class="lbl">没做好的，明年改掉</div>
+<div class="cards" data-grp="b" style="grid-template-columns:repeat(3,1fr); grid-template-rows:auto auto auto;"><div class="card" style="grid-row:span 3">
+  <div class="ct nw" data-row="1">AI 效果没把关</div>
+  <div class="line" data-row="2" style="margin-top:10px">通话摘要、AI 身份识别没赶上 OS4</div>
+  <div class="fix nw" data-row="3">明年：效果不过关不发版</div>
+</div><div class="card" style="grid-row:span 3">
+  <div class="ct nw" data-row="1">问题发现得太晚</div>
+  <div class="line" data-row="2" style="margin-top:10px">提测前只拦下 26.6% 的问题</div>
+  <div class="fix nw" data-row="3">明年：加研发自测和夜间自动化测试</div>
+</div><div class="card" style="grid-row:span 3">
+  <div class="ct nw" data-row="1">方案没算清成本</div>
+  <div class="line" data-row="2" style="margin-top:10px">台历小部件等因成本太高没做</div>
+  <div class="fix nw" data-row="3">明年：定方案前先让研发估成本</div>
+</div></div>
+
+</div></body></html>
