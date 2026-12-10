@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>2026 年目标达成情况 · 总览图</title>
+<style>
+  /* 画布 1280 宽，按 3 倍渲染成 3840 宽 PNG。贴进飞书按正文宽度（约 820）显示时，正文字约 13px，看得清。
+     全浅色、一种主色（蓝），不用大号彩色数字；并列的块同一结构、同样条数。 */
+  /* MiSans 各字重的 usWeightClass 不标准（Regular 330、Bold 630、Heavy 700），浏览器按数值匹配会把 400 配成 Demibold、700 配成 Heavy。
+     这里把 400/500/600/700 分别钉到 Regular/Medium/Semibold/Bold 四个字面，和 Figma 里的字重一一对应。 */
+  @font-face { font-family: "MiSans"; font-weight: 400; src: local("MiSans Regular"), local("MiSans-Regular"); }
+  @font-face { font-family: "MiSans"; font-weight: 500; src: local("MiSans Medium"), local("MiSans-Medium"); }
+  @font-face { font-family: "MiSans"; font-weight: 600; src: local("MiSans Semibold"), local("MiSans-Semibold"); }
+  @font-face { font-family: "MiSans"; font-weight: 700; src: local("MiSans Bold"), local("MiSans-Bold"); }
+  :root {
+    --blue: #2f6bff;
+    --blue-soft: #f3f6ff;
+    --blue-line: #d9e3ff;
+    --ink: #1f2329;
+    --ink-2: #4e5969;
+    --ink-3: #8f959e;
+    --card: #f7f8fa;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #fff; font-family: MiSans, "PingFang SC", sans-serif; color: var(--ink); -webkit-font-smoothing: antialiased; }
+  #page { width: 1280px; padding: 52px 56px 56px; background: #fff; }
+
+  h1 { font-size: 40px; font-weight: 700; line-height: 1.3; letter-spacing: .3px; white-space: nowrap; }
+  .sub { margin-top: 12px; font-size: 20px; line-height: 1.5; color: var(--ink-2); white-space: nowrap; }
+  .rule { margin-top: 24px; height: 2px; background: var(--blue); opacity: .8; }
+
+  .row { display: flex; align-items: center; gap: 12px; white-space: nowrap; }
+  .pill { display: inline-block; font-size: 15px; font-weight: 500; line-height: 1.4; color: var(--blue); background: #fff;
+          border: 1.5px solid var(--blue); border-radius: 999px; padding: 2px 12px; white-space: nowrap; }
+
+  /* 总目标：浅蓝底，两块并列，同一结构（名称 + 状态 + 一句结果） */
+  .total { margin-top: 28px; background: var(--blue-soft); border: 1px solid var(--blue-line); border-radius: 16px; padding: 24px 32px 28px; }
+  .hd { display: flex; align-items: baseline; gap: 14px; white-space: nowrap; }
+  .tag { font-size: 16px; font-weight: 600; color: var(--blue); letter-spacing: 1px; }
+  .hd b { font-size: 28px; font-weight: 700; }
+  .two { margin-top: 20px; display: grid; grid-template-columns: 1fr 1fr; }
+  .part { padding-right: 32px; }
+  .part + .part { padding-left: 32px; padding-right: 0; border-left: 1px solid var(--blue-line); }
+  .pt { font-size: 22px; font-weight: 600; }
+  .pv { margin-top: 12px; font-size: 20px; line-height: 1.5; font-weight: 500; white-space: nowrap; }
+
+  /* 分项目标：2×2 四张卡，同一结构（名称 + 状态 → 两条结果 → 一行灰色目标） */
+  .lbl { margin-top: 30px; font-size: 17px; font-weight: 600; color: var(--ink-2); letter-spacing: 1px; }
+  .cards { margin-top: 12px; display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .card { display: flex; flex-direction: column; background: var(--card); border-radius: 16px; padding: 22px 28px 20px; }
+  .ct { font-size: 24px; font-weight: 700; }
+  .cr { margin: 14px 0 16px; list-style: none; }
+  .cr li { position: relative; padding-left: 18px; font-size: 20px; line-height: 1.6; font-weight: 500; white-space: nowrap; }
+  .cr li::before { content: ""; position: absolute; left: 2px; top: .72em; width: 6px; height: 6px; border-radius: 50%; background: var(--blue); opacity: .7; }
+  .cg { margin-top: auto; font-size: 15px; line-height: 1.5; color: var(--ink-3); white-space: nowrap; }
+</style>
+</head>
+<body>
+<div id="page">
+  <h1>2026 年目标达成情况：8 个应用和门店顾客满意度全部达标</h1>
+  <div class="sub">分项目标里基础体验、质量、工程效能超额达成，产品力只有通话摘要和 AI 身份识别没随 OS4 上线</div>
+  <div class="rule"></div>
+
+  <div class="total">
+    <div class="hd"><span class="tag">总目标</span><b>用户满意度</b></div>
+    <div class="two">
+      <div class="part">
+        <div class="row"><span class="pt">8 个应用</span><span class="pill">全部达到 OS4 目标</span></div>
+        <div class="pv">满意度最低的系统设置翻了一倍多：10.2% → 22.8%</div>
+      </div>
+      <div class="part">
+        <div class="row"><span class="pt">门店顾客</span><span class="pill">达成年度目标</span></div>
+        <div class="pv">顾客 NSS 72.7，比目标 70 高 2.7 分</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="lbl">分项目标</div>
+  <div class="cards">
+    <div class="card">
+      <div class="row"><span class="ct">基础体验</span><span class="pill">超额达成</span></div>
+      <ul class="cr">
+        <li>高中低端机流畅达标率都超过对标机</li>
+        <li>内存、CPU 占用都比竞品少 25% 以上</li>
+      </ul>
+      <div class="cg">目标：流畅、内存、CPU 对标友商，进程、稳定性达到内部目标</div>
+    </div>
+    <div class="card">
+      <div class="row"><span class="ct">产品力</span><span class="pill">基本达成</span></div>
+      <ul class="cr">
+        <li>小爱能直接调用设置、日程、通话的功能</li>
+        <li>通话摘要、AI 身份识别没随 OS4 上线</li>
+      </ul>
+      <div class="cg">目标：设置、日程、通话的 AI 功能上线，美学和门店体验达标</div>
+    </div>
+    <div class="card">
+      <div class="row"><span class="ct">质量</span><span class="pill">超额达成</span></div>
+      <ul class="cr">
+        <li>版本遗留问题少 70%</li>
+        <li>问题解决周期缩短 39.6%</li>
+      </ul>
+      <div class="cg">目标：版本质量、问题修复、上市质量都好于 OS3</div>
+    </div>
+    <div class="card">
+      <div class="row"><span class="ct">工程效能</span><span class="pill">超额达成</span></div>
+      <ul class="cr">
+        <li>每月发一版，同样人力多交付 7 个版本</li>
+        <li>自动化率从 21% 提到 50%</li>
+      </ul>
+      <div class="cg">目标：需求交付好于 OS3，研发从两个月一版提到每月一版</div>
+    </div>
+  </div>
+</div>
+</body>
+</html>
