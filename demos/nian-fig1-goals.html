@@ -44,7 +44,7 @@
   .pt { font-size: 22px; font-weight: 600; }
   .pv { margin-top: 12px; font-size: 20px; line-height: 1.5; font-weight: 500; white-space: nowrap; }
 
-  /* 分项目标：2×2 四张卡，同一结构（名称 + 状态 → 两条结果 → 一行灰色目标） */
+  /* 目标拆解：2×2 四张卡，同一结构（名称 + 状态 → 两条结果 → 一行灰色目标） */
   .lbl { margin-top: 30px; font-size: 17px; font-weight: 600; color: var(--ink-2); letter-spacing: 1px; }
   .cards { margin-top: 12px; display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
   .card { display: flex; flex-direction: column; background: var(--card); border-radius: 16px; padding: 22px 28px 20px; }
@@ -58,7 +58,7 @@
 <body>
 <div id="page">
   <h1>2026 年目标达成情况：8 个应用和门店顾客满意度全部达标</h1>
-  <div class="sub">分项目标里基础体验、质量、工程效能超额达成，产品力只有通话摘要和 AI 身份识别没随 OS4 上线</div>
+  <div class="sub">基础体验、质量、工程效能超额达成，产品力只有通话摘要和 AI 身份识别没随 OS4 上线</div>
   <div class="rule"></div>
 
   <div class="total">
@@ -75,16 +75,8 @@
     </div>
   </div>
 
-  <div class="lbl">分项目标</div>
+  <div class="lbl">目标拆解</div>
   <div class="cards">
-    <div class="card">
-      <div class="row"><span class="ct">基础体验</span><span class="pill">超额达成</span></div>
-      <ul class="cr">
-        <li>高中低端机流畅达标率都超过对标机</li>
-        <li>内存、CPU 占用都比竞品少 25% 以上</li>
-      </ul>
-      <div class="cg">目标：流畅、内存、CPU 对标友商，进程、稳定性达到内部目标</div>
-    </div>
     <div class="card">
       <div class="row"><span class="ct">产品力</span><span class="pill">基本达成</span></div>
       <ul class="cr">
@@ -92,6 +84,14 @@
         <li>通话摘要、AI 身份识别没随 OS4 上线</li>
       </ul>
       <div class="cg">目标：设置、日程、通话的 AI 功能上线，美学和门店体验达标</div>
+    </div>
+    <div class="card">
+      <div class="row"><span class="ct">基础体验</span><span class="pill">超额达成</span></div>
+      <ul class="cr">
+        <li>高中低端机流畅达标率都超过对标机</li>
+        <li>内存、CPU 占用都比竞品少 25% 以上</li>
+      </ul>
+      <div class="cg">目标：流畅、内存、CPU 对标友商，进程、稳定性达到内部目标</div>
     </div>
     <div class="card">
       <div class="row"><span class="ct">质量</span><span class="pill">超额达成</span></div>
