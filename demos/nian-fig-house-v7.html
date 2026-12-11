@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN"><head><meta charset="utf-8"><title>一方应用体验赛道战略屋 v7</title><style>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>一方应用体验赛道战略屋 v7（用户场景版）</title><style>
 @font-face { font-family: "MiSans"; font-weight: 400; src: local("MiSans Regular"), local("MiSans-Regular"); }
 @font-face { font-family: "MiSans"; font-weight: 500; src: local("MiSans Medium"), local("MiSans-Medium"); }
 @font-face { font-family: "MiSans"; font-weight: 700; src: local("MiSans Bold"), local("MiSans-Bold"); }
@@ -20,12 +20,14 @@ h1 { font-size:34px; font-weight:700; line-height:1.3; white-space:nowrap; }
 .roof .txt { position:absolute; left:0; right:0; top:44px; text-align:center; color:#fff; }
 .pill { display:inline-block; font-size:13px; font-weight:500; border:1px solid rgba(255,255,255,.7); border-radius:999px; padding:2px 12px; letter-spacing:2px; background:rgba(255,255,255,.12); }
 .goal3 { margin-top:10px; font-size:28px; font-weight:700; line-height:40px; letter-spacing:1px; }
-.beam { display:grid; grid-template-columns:repeat(3, 1fr); column-gap:14px; margin:0 26px; padding:14px 18px; background:#f5f7fb; border:1px solid var(--line); border-radius:12px; }
-.u { display:flex; align-items:baseline; gap:10px; }
-.u .tp { flex:none; font-size:12px; font-weight:700; color:#2f6bff; background:#e6eeff; border-radius:6px; padding:2px 7px; letter-spacing:.5px; }
-.u b { font-size:15px; font-weight:700; }
-.u + .us { margin-top:4px; }
-.us { font-size:13px; color:var(--ink-2); padding-left:50px; }
+.beam4 { display:grid; grid-template-columns:1fr 1fr 1.4fr 1fr; column-gap:14px; margin:0 26px; padding:8px; background:#f5f7fb; border:1px solid var(--line); border-radius:12px; }
+.st4 { position:relative; padding:9px 12px 10px; border-radius:9px; }
+.st4.hot { background:#e6eeff; }
+.st4 .arr { position:absolute; left:-12px; top:17px; font-size:18px; line-height:18px; color:#b3bdd1; }
+.sn { font-size:15px; font-weight:700; }
+.sn i { font-style:normal; font-size:12px; font-weight:700; color:#2f6bff; margin-right:7px; letter-spacing:.5px; }
+.hot .sn { color:#2f6bff; }
+.sd { margin-top:3px; font-size:13px; color:var(--ink-2); }
 .cols { display:grid; grid-template-columns:repeat(3, 1fr); column-gap:14px; margin:0 26px; }
 .pc { position:relative; overflow:hidden; display:flex; flex-direction:column; background:#fff; border:1px solid var(--line); border-radius:12px; padding:18px 16px 16px; box-shadow:0 4px 14px rgba(31,35,41,.05); }
 .pc .bar { position:absolute; left:0; top:0; right:0; height:4px; background:var(--c); }
@@ -57,11 +59,12 @@ h1 { font-size:34px; font-weight:700; line-height:1.3; white-space:nowrap; }
 <path d="M 0 172 L 512.0 12 Q 542.0 -4 572.0 12 L 1084 172 Z" fill="url(#rg)"/>
 </svg><div class="txt"><div class="pill nw">三年战略目标</div><div class="goal3"><div class="nw">一方应用稳定流畅、易用贴心</div><div class="nw">AI 让用户少找、少记、少操心</div></div></div></div></div>
 
-<div class="lab nw">目标用户</div>
-<div><div class="beam">
-<div><div class="u"><span class="tp nw">TOP1</span><b class="nw">守住存量用户</b></div><div class="us nw">久用流畅，升级更好用</div></div>
-<div><div class="u"><span class="tp nw">TOP2</span><b class="nw">争取中低端基本盘</b></div><div class="us nw">不卡、不发热、续航好</div></div>
-<div><div class="u"><span class="tp nw">TOP3</span><b class="nw">争取高端基本盘</b></div><div class="us nw">愿意尝鲜，为新科技买单</div></div>
+<div class="lab nw">用户场景</div>
+<div><div class="beam4">
+<div class="st4"><div class="sn nw"><i>01</i>门店试机</div><div class="sd nw">试机流畅，卖点一看就懂</div></div>
+<div class="st4"><span class="arr">›</span><div class="sn nw"><i>02</i>开箱换机</div><div class="sd nw">旧手机的东西一次搬过来</div></div>
+<div class="st4 hot"><span class="arr">›</span><div class="sn nw"><i>03</i>每天用</div><div class="sd nw">闹钟准、来电看得清、设置一次找到</div></div>
+<div class="st4"><span class="arr">›</span><div class="sn nw"><i>04</i>系统更新</div><div class="sd nw">升级后不变慢、更好用</div></div>
 </div></div>
 
 <div class="lab nw">三个方向</div>
@@ -85,7 +88,7 @@ h1 { font-size:34px; font-weight:700; line-height:1.3; white-space:nowrap; }
     <div class="li nw">骚扰来电提前识别</div></div>
   <div class="sub"><div class="st nw">日历、天气</div>
     <div class="li nw">日历少打扰、好创建</div>
-    <div class="li nw">课程表上线</div>
+    <div class="li nw">课表放进日历</div>
     <div class="li nw">天气预报更准、看得更远</div></div>
 </div>
 <div class="pc" style="--c:var(--c3); --t:var(--t3);"><div class="bar"></div>
@@ -118,10 +121,10 @@ h1 { font-size:34px; font-weight:700; line-height:1.3; white-space:nowrap; }
 
 <div class="lab nw">子赛道</div>
 <div><div class="base">
-<div class="k"><b class="nw">门店体验</b><span class="nw">试机流畅，卖点看得懂</span></div>
-<div class="k"><b class="nw">设备管理</b><span class="nw">换机完整，设置找得到</span></div>
-<div class="k"><b class="nw">日程出行</b><span class="nw">闹钟准时，行程自动进日历</span></div>
-<div class="k"><b class="nw">通讯</b><span class="nw">来电看得清，通话要点自动整理</span></div>
+<div class="k"><b class="nw">门店体验</b><span class="nw">门店演示机、MiShow</span></div>
+<div class="k"><b class="nw">设备管理</b><span class="nw">设置、换机、系统更新</span></div>
+<div class="k"><b class="nw">日程出行</b><span class="nw">日历、天气、时钟、出行助手</span></div>
+<div class="k"><b class="nw">通讯</b><span class="nw">电话、短信、联系人</span></div>
 </div></div>
 </div>
 </div></body></html>
