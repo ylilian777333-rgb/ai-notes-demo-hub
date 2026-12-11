@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>一方应用在横测里排第几</title>
+<style>
+@font-face { font-family: "MiSans"; font-weight: 400; src: local("MiSans Regular"), local("MiSans-Regular"); }
+@font-face { font-family: "MiSans"; font-weight: 500; src: local("MiSans Medium"), local("MiSans-Medium"); }
+@font-face { font-family: "MiSans"; font-weight: 700; src: local("MiSans Bold"), local("MiSans-Bold"); }
+:root { --blue:#2f6bff; --blue-soft:#f3f6ff; --blue-line:#d9e3ff; --ink:#1f2329; --ink-2:#4e5969; --ink-3:#8f959e; --card:#f7f8fa; --line:#e5e6eb; }
+* { box-sizing:border-box; margin:0; padding:0; }
+body { background:#fff; font-family:MiSans,"PingFang SC",sans-serif; color:var(--ink); -webkit-font-smoothing:antialiased; }
+#page { width:1280px; padding:48px 56px 46px; background:#fff; }
+h1 { font-size:34px; font-weight:700; line-height:1.3; white-space:nowrap; }
+.sub { margin-top:10px; font-size:18px; line-height:1.5; color:var(--ink-2); white-space:nowrap; }
+.rule { margin-top:20px; height:2px; background:var(--blue); opacity:.8; }
+.nw { white-space:nowrap; }
+.lbl { margin-top:26px; font-size:16px; font-weight:700; color:var(--ink-2); letter-spacing:1px; }
+.lbl span { font-weight:400; color:var(--ink-3); letter-spacing:0; margin-left:8px; font-size:14px; }
+
+.ladder { margin-top:14px; border-radius:16px; overflow:hidden; border:1px solid var(--line); }
+.band { display:grid; grid-template-columns:96px 1fr; min-height:74px; border-top:1px solid var(--line); }
+.band:first-child { border-top:none; }
+.band:nth-child(even) .lane { background:#fafbfc; }
+.rk { display:flex; align-items:center; justify-content:center; font-size:17px; font-weight:700; color:var(--ink-3); background:#f7f8fa; border-right:1px solid var(--line); }
+.band.goal .rk { color:var(--blue); background:var(--blue-soft); }
+.lane { display:flex; align-items:center; gap:12px; padding:10px 16px; }
+.band.goal .lane { background:var(--blue-soft); }
+.empty { font-size:15px; color:var(--blue); font-weight:500; }
+.empty span { color:var(--ink-3); font-weight:400; margin-left:10px; }
+.chip { min-width:172px; background:#fff; border:1px solid var(--line); border-radius:12px; padding:9px 14px 8px; box-shadow:0 2px 8px rgba(31,35,41,.04); }
+.chip .t { display:flex; align-items:baseline; gap:8px; }
+.chip .n { font-size:16px; font-weight:700; }
+.chip .mv { font-size:14px; font-weight:700; color:var(--blue); }
+.chip .mv.flat { color:var(--ink-3); font-weight:500; }
+.chip .s { margin-top:3px; font-size:12.5px; color:var(--ink-3); }
+.note { margin-top:10px; font-size:13.5px; color:var(--ink-3); }
+.ctx { margin-top:12px; display:grid; grid-template-columns:372px 1fr; column-gap:16px; }
+.panel { background:var(--card); border-radius:14px; padding:18px 22px 20px; }
+.pt { font-size:16px; font-weight:700; }
+.pod { margin-top:12px; display:flex; flex-direction:column; gap:7px; }
+.pr { display:flex; align-items:center; gap:12px; height:38px; padding:0 14px; border-radius:10px; background:#fff; border:1px solid var(--line); }
+.pr .r { width:40px; font-size:15px; font-weight:700; color:var(--ink-3); }
+.pr .v { font-size:15px; font-weight:500; color:var(--ink-2); }
+.pr.me { background:var(--blue-soft); border-color:var(--blue-line); }
+.pr.me .r, .pr.me .v { color:var(--blue); font-weight:700; }
+.chg { margin-top:9px; font-size:13.5px; color:var(--ink-2); }
+.dots { margin-top:12px; display:grid; grid-template-columns:150px 276px 1fr; row-gap:7px; align-items:center; }
+.dl { font-size:14.5px; font-weight:500; }
+.trk { display:flex; gap:10px; }
+.d { width:36px; height:27px; border-radius:14px; background:#fff; border:1px solid var(--line); font-size:12.5px; color:#c0c4cc; display:flex; align-items:center; justify-content:center; }
+.d.me { background:var(--blue); border-color:var(--blue); color:#fff; font-weight:700; }
+.dn { font-size:13.5px; color:var(--ink-3); padding-left:6px; }
+</style></head>
+<body><div id="page">
+<h1>一方应用在横测里排第几</h1>
+<div class="sub">旗舰机 OS4：有对比的 8 个应用里 6 个名次往前、2 个持平，短信、日历到第 2；还没有排第一的</div>
+<div class="rule"></div>
+
+<div class="lbl nw">一方应用<span>旗舰机 OS4 满意度，6 家对比；箭头是比高端机 OS3 同期往前几位</span></div>
+<div class="ladder"><div class="band goal"><div class="rk nw">第 1</div><div class="lane"><div class="empty nw">三年目标在这一档<span>还没有一方应用排到第一</span></div></div></div><div class="band"><div class="rk nw">第 2</div><div class="lane"><div class="chip"><div class="t"><span class="n nw">短信</span><span class="mv nw">↑3</span></div><div class="s nw">通讯 · 离第一差 0.8 分</div></div><div class="chip"><div class="t"><span class="n nw">日历</span><span class="mv nw">↑2</span></div><div class="s nw">日程出行 · 离第一差 4.0 分</div></div></div></div><div class="band"><div class="rk nw">第 3</div><div class="lane"><div class="chip"><div class="t"><span class="n nw">天气</span><span class="mv nw">↑1</span></div><div class="s nw">日程出行 · 离第一差 1.6 分</div></div></div></div><div class="band"><div class="rk nw">第 4</div><div class="lane"><div class="chip"><div class="t"><span class="n nw">电话</span><span class="mv flat nw">持平</span></div><div class="s nw">通讯 · 离第一差 1.9 分</div></div></div></div><div class="band"><div class="rk nw">第 5</div><div class="lane"><div class="chip"><div class="t"><span class="n nw">系统设置</span><span class="mv nw">↑1</span></div><div class="s nw">设备管理 · 离第一差 4.2 分</div></div><div class="chip"><div class="t"><span class="n nw">联系人</span><span class="mv nw">↑2</span></div><div class="s nw">通讯 · 离第一差 3.9 分</div></div><div class="chip"><div class="t"><span class="n nw">时钟</span><span class="mv flat nw">持平</span></div><div class="s nw">日程出行 · 离第一差 7.4 分</div></div><div class="chip"><div class="t"><span class="n nw">换机</span><span class="mv nw">↑1</span></div><div class="s nw">设备管理 · 离第一差 20.0 分</div></div></div></div><div class="band"><div class="rk nw">第 6</div><div class="lane"><div class="chip"><div class="t"><span class="n nw">出行助手</span></div><div class="s nw">日程出行 · 离第一差 8.0 分</div></div></div></div></div>
+<div class="note nw">比行业平均高：短信、天气、日历、电话；低：换机 9.2 分、出行助手 5 分。门店体验不在横测里，顾客 NSS 72.7，达到目标。</div>
+<div class="lbl nw">整机<span>HyperOS 3.0 全机型竞争力报告，2026 年 4 月</span></div>
+<div class="ctx">
+  <div class="panel"><div class="pt nw">满意度：6 家排名</div><div class="pod"><div class="pr"><span class="r nw">1</span><span class="v nw">iOS</span></div><div class="pr"><span class="r nw">2</span><span class="v nw">鸿蒙</span></div><div class="pr"><span class="r nw">3–5</span><span class="v nw">ColorOS · OriginOS · MagicOS</span></div><div class="pr me"><span class="r nw">6</span><span class="v nw">HyperOS</span></div></div><div class="chg nw">比上一版下滑 1 位，被 ColorOS 反超</div></div>
+  <div class="panel"><div class="pt nw">HyperOS 各项在 6 家里排第几</div><div class="dots"><div class="dl nw">流畅</div><div class="trk"><span class="d">1</span><span class="d">2</span><span class="d">3</span><span class="d">4</span><span class="d">5</span><span class="d me">6</span></div><div class="dn nw">持续垫底</div><div class="dl nw">稳定</div><div class="trk"><span class="d">1</span><span class="d">2</span><span class="d">3</span><span class="d">4</span><span class="d">5</span><span class="d me">6</span></div><div class="dn nw">持续垫底</div><div class="dl nw">易用</div><div class="trk"><span class="d">1</span><span class="d">2</span><span class="d">3</span><span class="d">4</span><span class="d">5</span><span class="d me">6</span></div><div class="dn nw">和 MagicOS 并列最后</div><div class="dl nw">美观</div><div class="trk"><span class="d">1</span><span class="d">2</span><span class="d">3</span><span class="d">4</span><span class="d">5</span><span class="d me">6</span></div><div class="dn nw">被 MagicOS 赶超</div><div class="dl nw">互联互通</div><div class="trk"><span class="d">1</span><span class="d">2</span><span class="d">3</span><span class="d">4</span><span class="d me">5</span><span class="d">6</span></div><div class="dn nw">上升 1 位</div><div class="dl nw">AI 智能</div><div class="trk"><span class="d">1</span><span class="d">2</span><span class="d">3</span><span class="d">4</span><span class="d me">5</span><span class="d">6</span></div><div class="dn nw">下滑 2 位</div><div class="dl nw">超级小爱</div><div class="trk"><span class="d">1</span><span class="d">2</span><span class="d">3</span><span class="d">4</span><span class="d me">5</span><span class="d">6</span></div><div class="dn nw">落后安卓友商</div><div class="dl nw">系统应用的 AI 功能</div><div class="trk"><span class="d">1</span><span class="d">2</span><span class="d me">3</span><span class="d">4</span><span class="d">5</span><span class="d">6</span></div><div class="dn nw">仅次于鸿蒙、MagicOS</div></div></div>
+</div>
+
+</div></body></html>
