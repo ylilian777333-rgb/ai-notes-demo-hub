@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>2027 年打法一张图</title>
+<style>
+@font-face { font-family: "MiSans"; font-weight: 400; src: local("MiSans Regular"), local("MiSans-Regular"); }
+@font-face { font-family: "MiSans"; font-weight: 500; src: local("MiSans Medium"), local("MiSans-Medium"); }
+@font-face { font-family: "MiSans"; font-weight: 700; src: local("MiSans Bold"), local("MiSans-Bold"); }
+:root { --blue:#2f6bff; --b1:#eef3ff; --b2:#dfe8ff; --b3:#c7d6ff; --ink:#1f2329; --ink-2:#4e5969; --ink-3:#8f959e; --card:#f7f8fa; --line:#e5e6eb; }
+* { box-sizing:border-box; margin:0; padding:0; }
+body { background:#fff; font-family:MiSans,"PingFang SC",sans-serif; color:var(--ink); -webkit-font-smoothing:antialiased; }
+#page { width:1280px; padding:48px 56px 46px; background:#fff; }
+h1 { font-size:34px; font-weight:700; line-height:1.3; white-space:nowrap; }
+.sub { margin-top:10px; font-size:18px; line-height:1.5; color:var(--ink-2); white-space:nowrap; }
+.rule { margin-top:20px; height:2px; background:var(--blue); opacity:.8; }
+.nw { white-space:nowrap; }
+
+.layers { margin-top:24px; display:grid; grid-template-columns:120px 1fr; row-gap:14px; }
+.lb { display:flex; flex-direction:column; align-items:center; justify-content:center; background:var(--b1); border-radius:12px; font-size:16px; font-weight:700; color:var(--blue); text-align:center; line-height:1.4; }
+.lb span { margin-top:4px; font-size:11.5px; font-weight:500; color:var(--ink-3); white-space:nowrap; }
+.box { border:1.5px dashed var(--b3); border-radius:14px; padding:14px; display:grid; gap:12px; }
+.b4 { grid-template-columns:repeat(4, 1fr); }
+.b3 { grid-template-columns:repeat(3, 1fr); }
+.c { background:#fff; border:1px solid var(--line); border-radius:12px; padding:14px 16px 12px; display:flex; flex-direction:column; box-shadow:0 2px 8px rgba(31,35,41,.04); }
+.c .n { font-size:17px; font-weight:700; }
+.c .i { margin-top:8px; font-size:13.5px; line-height:1.5; color:var(--ink-2); padding-left:10px; position:relative; }
+.c .i::before { content:""; position:absolute; left:0; top:9px; width:4px; height:4px; border-radius:50%; background:var(--b3); }
+.c .g { margin-top:auto; padding-top:10px; font-size:14px; font-weight:700; color:var(--blue); }
+.c .g::before { content:""; display:block; height:1px; background:var(--line); margin-bottom:9px; }
+.wide { background:var(--b1); border:1px solid var(--b2); border-radius:12px; padding:16px 18px; display:grid; grid-template-columns:1fr 300px; column-gap:24px; align-items:center; }
+.wide .n { font-size:17px; font-weight:700; }
+.wide .tag { display:inline-block; margin-left:10px; font-size:12.5px; font-weight:500; color:var(--blue); border:1px solid var(--b3); background:#fff; border-radius:999px; padding:1px 9px; vertical-align:2px; }
+.wide .row { margin-top:8px; display:flex; gap:8px; flex-wrap:wrap; }
+.wide .p { font-size:13.5px; color:var(--ink); background:#fff; border-radius:8px; padding:5px 10px; }
+.wide .gl { font-size:14px; line-height:1.6; color:var(--ink-2); }
+.wide .gl b { color:var(--blue); }
+</style></head>
+<body><div id="page">
+<h1>2027 年打法一张图</h1>
+<div class="sub">先保基础体验；产品按四个子赛道提满意度、上 Agent；技术、美学、质量各定一组能验收的数</div>
+<div class="rule"></div>
+
+<div class="layers">
+  <div class="lb">产品<span>四个子赛道</span></div>
+  <div class="box b4"><div class="c"><div class="n nw">设备管理</div><div class="i">设置支持自然语言搜索功能</div><div class="i">换机支持 160MHz，有线和无线同时传输</div><div class="i">Agent：小爱里问用法，按场景推荐功能</div><div class="g nw">设置第 5 → 第 3</div></div><div class="c"><div class="n nw">日程出行</div><div class="i">课程表上线，天气多端布局、15–30 天预报</div><div class="i">更多日程类型：快递取件、聚餐、演出、课程</div><div class="i">和携程、同程、飞猪合作导入行程</div><div class="g nw">日历、天气冲第 1</div></div><div class="c"><div class="n nw">通讯</div><div class="i">按通话内容补号码标签，提高标记率</div><div class="i">通话摘要和 AI 身份识别，支持端侧</div><div class="i">三方 IM 通过通用接口收发消息</div><div class="g nw">电话第 4 → 第 3</div></div><div class="c"><div class="n nw">门店体验</div><div class="i">演示 ROM、MiShow 和三方应用自动升级</div><div class="i">每款主力新品至少 2 个互动演示</div><div class="i">非手机品类补齐选购和对比</div><div class="g nw">24 小时升级率 99%</div></div></div>
+  <div class="lb">基础体验<span>先保</span></div>
+  <div class="wide"><div><div class="n">一套基础体验模型，从线上反馈管到进版前<span class="tag nw">资源冲突先保</span></div>
+      <div class="row"><span class="p nw">对标友商建模型，逐项优化</span><span class="p nw">用户反馈的卡顿每周修复</span><span class="p nw">研发自测接入模型，变差的不进版</span><span class="p nw">闹钟、提醒、行程逐项治理</span></div></div>
+    <div class="gl"><b>高中低端机指标优于竞品</b><br>1–2 月卡顿监控覆盖 80% 反馈场景<br>3–4 月静态模型、CPU、GPU 负载达标</div></div>
+  <div class="lb">支撑<span>技术 · 美学 · 质量</span></div>
+  <div class="box b3"><div class="c"><div class="n nw">技术</div><div class="i">多形态页面合成一套界面框架</div><div class="i">AI 能力做进一方应用，跨应用走官方接口</div><div class="i">提测前自测，每晚自动跑流畅度和内存测试</div><div class="g nw">提测前发现问题 26.6% → 50%</div></div><div class="c"><div class="n nw">美学</div><div class="i">颜色、字号等设计变量（Token）刷新</div><div class="i">设计模式标准化</div><div class="i">MIUIX 控件和材质全部接入</div><div class="g nw">控件和材质覆盖 94%</div></div><div class="c"><div class="n nw">质量</div><div class="i">测试策略刷新，人手往前移</div><div class="i">缺陷知识库，用 AI 过滤重复和无效单</div><div class="i">需求接入 AI 测试设计</div><div class="g nw">交付前段拦截率 ≥85%</div></div></div>
+</div>
+
+</div></body></html>

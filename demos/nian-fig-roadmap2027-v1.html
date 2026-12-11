@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>2027 年按版本做什么、年底做到第几</title>
+<style>
+@font-face { font-family: "MiSans"; font-weight: 400; src: local("MiSans Regular"), local("MiSans-Regular"); }
+@font-face { font-family: "MiSans"; font-weight: 500; src: local("MiSans Medium"), local("MiSans-Medium"); }
+@font-face { font-family: "MiSans"; font-weight: 700; src: local("MiSans Bold"), local("MiSans-Bold"); }
+:root { --blue:#2f6bff; --b1:#eef3ff; --b2:#dfe8ff; --b3:#c7d6ff; --ink:#1f2329; --ink-2:#4e5969; --ink-3:#8f959e; --card:#f7f8fa; --line:#e5e6eb; }
+* { box-sizing:border-box; margin:0; padding:0; }
+body { background:#fff; font-family:MiSans,"PingFang SC",sans-serif; color:var(--ink); -webkit-font-smoothing:antialiased; }
+#page { width:1280px; padding:48px 56px 46px; background:#fff; }
+h1 { font-size:34px; font-weight:700; line-height:1.3; white-space:nowrap; }
+.sub { margin-top:10px; font-size:18px; line-height:1.5; color:var(--ink-2); white-space:nowrap; }
+.rule { margin-top:20px; height:2px; background:var(--blue); opacity:.8; }
+.nw { white-space:nowrap; }
+
+.rm { margin-top:24px; display:grid; grid-template-columns:150px repeat(3, 1fr) 262px; }
+.hd { padding:0 14px 12px; }
+.hd .t { font-size:16px; font-weight:700; }
+.hd .v { margin-top:2px; font-size:13px; color:var(--blue); font-weight:500; }
+.hd.goal { background:var(--b1); border-radius:14px 14px 0 0; padding-top:12px; }
+.hd.goal .t { color:var(--blue); }
+.axis { grid-column:2 / 5; position:relative; height:16px; margin:0 14px 8px; }
+.axis i { position:absolute; top:7px; left:0; right:0; height:2px; background:var(--b3); }
+.axis i::after { content:""; position:absolute; right:-2px; top:-4px; border-left:8px solid var(--b3); border-top:5px solid transparent; border-bottom:5px solid transparent; }
+.axis b { position:absolute; top:2px; width:12px; height:12px; border-radius:50%; background:#fff; border:2.5px solid var(--blue); }
+.gsp { background:var(--b1); }
+.lane { display:contents; }
+.ln { padding:14px 12px 14px 0; border-top:1px solid var(--line); }
+.ln b { display:block; font-size:16px; font-weight:700; }
+.ln span { display:block; margin-top:3px; font-size:12.5px; color:var(--ink-3); }
+.cell { padding:12px 14px; border-top:1px solid var(--line); display:flex; flex-direction:column; gap:7px; }
+.chip { font-size:13.5px; line-height:1.45; color:var(--ink); background:var(--card); border-radius:8px; padding:7px 10px; }
+.span { grid-column:2 / 5; padding:0 14px 12px; }
+.span .chip { background:#fff; border:1px dashed var(--line); color:var(--ink-2); }
+.span .chip b { color:var(--ink-3); font-weight:500; margin-right:8px; }
+.goalc { background:var(--b1); border-top:1px solid var(--b2); padding:12px 16px; display:flex; flex-direction:column; gap:6px; }
+.goalc .m { font-size:15px; font-weight:700; color:var(--blue); }
+.goalc .s { font-size:13px; line-height:1.45; color:var(--ink-2); }
+.gend { background:var(--b1); border-radius:0 0 14px 14px; height:14px; }
+.foot { margin-top:16px; font-size:13.5px; color:var(--ink-3); }
+</style></head>
+<body><div id="page">
+<h1>2027 年按版本做什么、年底做到第几</h1>
+<div class="sub">上半年 OS5.0 和 OS4.2 并行，下半年交付 OS5.0 二期和 OS5.0.1；资源冲突时先保基础体验</div>
+<div class="rule"></div>
+<div class="rm"><div></div><div class="hd"><div class="t nw">1–3 月</div><div class="v nw">OS5.0 和 OS4.2 并行</div></div><div class="hd"><div class="t nw">4 月</div><div class="v nw">OS5.0 一期</div></div><div class="hd"><div class="t nw">下半年</div><div class="v nw">OS5.0 二期、OS5.0.1</div></div><div class="hd goal"><div class="t nw">2027 年底</div><div class="v nw">要做到</div></div><div></div><div class="axis"><i></i><b style="left:calc(0% - 6px)"></b><b style="left:calc(33.3% - 6px)"></b><b style="left:calc(66.6% - 6px)"></b></div><div class="gsp"></div><div class="ln" style="grid-row:span 2"><b class="nw">设备管理</b><span>设置 · 换机</span></div><div class="cell"><div class="chip">设置知识库和工具接入二期（OS4.2）</div></div><div class="cell"><div class="chip">设置 AI 搜索（设备管理 Agent）</div></div><div class="cell"><div class="chip">用机助手功能问答</div></div><div class="goalc" style="grid-row:span 2"><div class="m">设置第 5 → 第 3</div><div class="s">满意度 ≥26.8%，换机接入率 90%</div></div><div class="span"><div class="chip"><b class="nw">全年</b>换机专项三期：160MHz、有线、鸿蒙换机、扫码建联</div></div><div class="ln" style="grid-row:span 2"><b class="nw">日程出行</b><span>日历 · 天气 · 时钟 · 出行助手</span></div><div class="cell"><div class="chip">开关机闹钟不响、提醒延迟、日程丢失治理</div><div class="chip">日程详情页改版；天气首页、15–30 天预报、定位治理</div></div><div class="cell"><div class="chip">日程出行 AI App 一期（4/5 前）</div><div class="chip">天气、日历、时钟美学一致</div></div><div class="cell"><div class="chip">日程出行二期</div><div class="chip">天气、日历、时钟接入中低端机高级材质</div></div><div class="goalc" style="grid-row:span 2"><div class="m">日历第 2 → 第 1，天气第 3 → 第 1</div><div class="s">闹钟响铃率 ≥99.5%</div></div><div class="span"><div class="chip"><b class="nw">全年</b>出行助手行程不显示治理，火车动态 15 → 3 分钟</div></div><div class="ln" style="grid-row:span 2"><b class="nw">通讯</b><span>电话 · 短信 · 联系人</span></div><div class="cell"><div class="chip">黄页对接工信部码号平台，121/123 短号码标记优化</div></div><div class="cell"><div class="chip">云端通话摘要</div></div><div class="cell"><div class="chip">端侧摘要默认开启、黄页反查、三方 IM 通用接口</div></div><div class="goalc" style="grid-row:span 2"><div class="m">电话第 4 → 第 3</div><div class="s">满意度 ≥55.6%，端侧摘要 30 日使用率 ≥85%</div></div><div class="span"><div class="chip"><b class="nw">全年</b>电话卡顿闪退专项，一键添加未存联系人</div></div><div class="ln" style="grid-row:span 2"><b class="nw">门店体验</b><span>MiShow · 演示机</span></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="goalc" style="grid-row:span 2"><div class="m">演示机 24 小时升级率 ≥99%</div><div class="s">还原未生效 ≤3%，卖点渗透率 4.39% → 7%</div></div><div class="span"><div class="chip"><b class="nw">全年</b>演示机设置还原、强制升级、异常监控；MiShow 流畅度治理，补互动引导</div></div><div class="ln" style="grid-row:span 2"><b class="nw">全赛道</b><span>基础体验 · 美学 · AI 服务化</span></div><div class="cell"><div class="chip">1–2 月卡顿埋点覆盖 80% 反馈场景</div></div><div class="cell"><div class="chip">3–4 月静态模型、CPU、GPU 负载达标</div><div class="chip">OS5.0 完成一方应用 AI 服务化</div></div><div class="cell"><div class="chip">其余美学场景随 OS5.X 分批</div></div><div class="goalc" style="grid-row:span 2"><div class="m">22 个降负载场景达标</div><div class="s">高负载下应用无响应清零，其余 5 个应用满意度不下滑</div></div><div class="span"><div class="chip"><b class="nw">全年</b>AI 服务每个降内存 5–10MB；AI 功能测试周期 2 周 → 2–3 天</div></div><div></div><div></div><div></div><div></div><div class="gend"></div></div><div class="foot nw">交付内容取自一方应用体验赛道 2027 年规划（4.0）；OS5.1 待共识：骚扰拦截覆盖短信、AI 代接、国际 appFunction、家庭公共日历</div>
+</div></body></html>
