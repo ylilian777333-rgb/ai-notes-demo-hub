@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>一方应用体验赛道 · 2027 年战略屋（大字版）</title><style>
+@font-face { font-family: "MiSans"; font-weight: 400; src: local("MiSans Regular"), local("MiSans-Regular"); }
+@font-face { font-family: "MiSans"; font-weight: 500; src: local("MiSans Medium"), local("MiSans-Medium"); }
+@font-face { font-family: "MiSans"; font-weight: 700; src: local("MiSans Bold"), local("MiSans-Bold"); }
+:root { --ink:#1f2329; --ink-2:#4e5969; --ink-3:#8f959e; --line:#e5e6eb;
+        --c1:#2f6bff; --t1:#eef3ff; --l1:#d3e0ff;
+        --c2:#0ea5a0; --t2:#e8f7f6; --l2:#c3ebe8;
+        --c3:#7a5cff; --t3:#f2eeff; --l3:#ddd3ff; }
+* { box-sizing:border-box; margin:0; padding:0; }
+body { background:#fff; font-family:MiSans,"PingFang SC",sans-serif; color:var(--ink); -webkit-font-smoothing:antialiased; }
+#page { width:1200px; padding:30px 34px 34px; background:#fff; }
+h1 { font-size:34px; font-weight:700; line-height:1.3; white-space:nowrap; }
+.rule { margin-top:18px; height:2px; background:#2f6bff; opacity:.8; }
+.nw { white-space:nowrap; }
+.wrap { margin-top:0; display:grid; grid-template-columns:80px 1fr; row-gap:14px; }
+.lab { display:flex; align-items:center; justify-content:flex-end; padding-right:14px; font-size:15.5px; font-weight:700; color:var(--ink-3); text-align:right; line-height:1.35; }
+.roof { position:relative; height:172px; }
+.roof svg { position:absolute; left:0; top:0; }
+.roof .txt { position:absolute; left:0; right:0; top:44px; text-align:center; color:#fff; }
+.pill { display:inline-block; font-size:14.5px; font-weight:500; border:1px solid rgba(255,255,255,.7); border-radius:999px; padding:2px 12px; letter-spacing:2px; background:rgba(255,255,255,.12); }
+.goal3 { margin-top:10px; font-size:32px; font-weight:700; line-height:45px; letter-spacing:1px; }
+.beam4 { display:grid; grid-template-columns:1fr 1fr 1.4fr 1fr; column-gap:14px; margin:0 22px; padding:8px; background:#f5f7fb; border:1px solid var(--line); border-radius:12px; }
+.st4 { position:relative; padding:14px 16px; border-radius:9px; }
+.st4.hot { background:#e6eeff; }
+.st4 .arr { position:absolute; left:-11px; top:41px; font-size:22px; line-height:22px; color:#b3bdd1; }
+.sn { font-size:22px; font-weight:700; line-height:30px; }
+.sn i { font-style:normal; font-size:14.5px; font-weight:700; color:#2f6bff; margin-right:9px; letter-spacing:.5px; }
+.hot .sn { color:#2f6bff; }
+.sa { margin-top:4px; font-size:15.5px; font-weight:500; color:#6b778c; }
+.sd { margin-top:6px; font-size:16.5px; line-height:1.45; color:var(--ink-2); }
+.cols { display:grid; grid-template-columns:repeat(3, 1fr); column-gap:14px; margin:0 22px; }
+.pc { position:relative; overflow:hidden; display:flex; flex-direction:column; background:#fff; border:1px solid var(--line); border-radius:12px; padding:18px 16px 16px; box-shadow:0 4px 14px rgba(31,35,41,.05); }
+.pc .bar { position:absolute; left:0; top:0; right:0; height:4px; background:var(--c); }
+.pc .tag { font-size:15px; font-weight:500; color:var(--c); letter-spacing:.5px; }
+.pc .ttl { margin-top:5px; font-size:22px; font-weight:700; line-height:1.35; }
+.sub { margin-top:12px; background:var(--t); border-radius:10px; padding:12px 14px 13px; }
+.sub:last-child { flex:1; }
+.sub .st { font-size:16.5px; font-weight:700; color:var(--c); }
+.sub .li { margin-top:8px; font-size:16.5px; line-height:1.5; padding-left:13px; position:relative; }
+.sub .li::before { content:""; position:absolute; left:0; top:10px; width:6px; height:6px; border-radius:50%; background:var(--c); }
+.tc { border:1px dashed var(--l); border-radius:10px; padding:11px 12px; font-size:15.5px; line-height:1.45; font-weight:500; color:var(--c); text-align:center; background:#fff; }
+.sup { display:grid; grid-template-columns:repeat(4, 1fr); column-gap:0; margin:0 22px; border-radius:12px; overflow:hidden; background:#eef1f5; }
+.s b { display:block; font-size:17px; font-weight:700; }
+.s span { display:block; margin-top:4px; font-size:15px; line-height:1.45; color:var(--ink-2); }
+.s { padding:13px 18px; border-left:1px solid #dfe3ea; }
+.s:first-child { border-left:none; }
+.base { display:grid; grid-template-columns:repeat(4, 1fr); column-gap:0; margin:0 22px; border-radius:12px; overflow:hidden; background:#eef1f5; }
+.k { padding:13px 18px; border-left:1px solid #dfe3ea; }
+.k:first-child { border-left:none; }
+.k b { display:block; font-size:17px; font-weight:700; }
+.k span { display:block; margin-top:4px; font-size:15px; color:var(--ink-2); }
+</style></head>
+<body><div id="page">
+<div class="wrap">
+<div class="lab nw"></div>
+<div><div class="roof"><svg width="1052" height="172" viewBox="0 0 1052 172">
+<defs><linearGradient id="rg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4f7dff"/><stop offset="1" stop-color="#7b63ff"/></linearGradient></defs>
+<path d="M 0 172 L 496.0 12 Q 526.0 -4 556.0 12 L 1052 172 Z" fill="url(#rg)"/>
+</svg><div class="txt"><div class="pill nw">2027年战略目标</div><div class="goal3"><div class="nw">一方应用稳定流畅、易用贴心</div><div class="nw">AI 让服务主动找到用户</div></div></div></div></div>
+
+<div class="lab nw">用户旅程</div>
+<div><div class="beam4">
+<div class="st4"><div class="sn nw"><i>01</i>买之前</div><div class="sa">门店试机</div><div class="sd">试机流畅，卖点一看就懂</div></div>
+<div class="st4"><span class="arr">›</span><div class="sn nw"><i>02</i>拿到新机</div><div class="sa">开箱换机</div><div class="sd">旧手机的东西一次搬过来</div></div>
+<div class="st4 hot"><span class="arr">›</span><div class="sn nw"><i>03</i>每天用</div><div class="sa">闹钟、日程、出行、电话、短信、设置</div><div class="sd">闹钟准、来电看得清、设置一次找到</div></div>
+<div class="st4"><span class="arr">›</span><div class="sn nw"><i>04</i>用久了</div><div class="sa">系统更新</div><div class="sd">升级后不变慢、更好用</div></div>
+</div></div>
+
+<div class="lab nw">三个方向</div>
+<div><div class="cols">
+<div class="pc" style="--c:var(--c1); --t:var(--t1);"><div class="bar"></div>
+  <div class="tag nw">基础体验</div><div class="ttl nw">天天用的，又稳又快</div>
+  <div class="sub"><div class="st nw">中低端也一样流畅</div>
+    <div class="li">中低端机和旗舰机同一套标准</div>
+    <div class="li">降负载、降内存，高负载也不卡</div>
+    <div class="li">老机久用不变慢</div></div>
+  <div class="sub"><div class="st nw">明星场景</div>
+    <div class="li">闹钟、提醒，到点就响</div>
+    <div class="li">换机，数据搬得全、搬得快</div>
+    <div class="li">门店演示机，随时是最新版本</div></div>
+</div>
+<div class="pc" style="--c:var(--c2); --t:var(--t2);"><div class="bar"></div>
+  <div class="tag nw">NSS</div><div class="ttl nw">常用应用，用着顺手</div>
+  <div class="sub"><div class="st nw">设置、电话</div>
+    <div class="li">换个说法也能搜到设置</div>
+    <div class="li">陌生来电看得清是谁</div>
+    <div class="li">骚扰来电提前识别</div></div>
+  <div class="sub"><div class="st nw">日历、天气</div>
+    <div class="li">日历少打扰、好创建</div>
+    <div class="li">课表放进日历</div>
+    <div class="li">天气预报更准、看得更远</div></div>
+</div>
+<div class="pc" style="--c:var(--c3); --t:var(--t3);"><div class="bar"></div>
+  <div class="tag nw">AI 竞争力</div><div class="ttl nw">AI 更主动，不用打开应用</div>
+  <div class="sub"><div class="st nw">说一句就做好</div>
+    <div class="li">一句话查功能、改设置</div>
+    <div class="li">在三方聊天应用里收发消息</div>
+    <div class="li">一句话打车、订票</div></div>
+  <div class="sub"><div class="st nw">不说也提前做</div>
+    <div class="li">行程、快递自动进日历，到点提醒</div>
+    <div class="li">来电先识别是谁，<br>网约车电话 AI 代接</div>
+    <div class="li">按场景推荐系统功能</div></div>
+</div>
+</div></div>
+
+<div class="lab nw">技术能力</div>
+<div><div class="cols">
+<div class="tc" style="--c:var(--c1); --l:var(--l1);">问题拦在提测前 · 每晚自动测流畅和内存</div>
+<div class="tc" style="--c:var(--c2); --l:var(--l2);">界面框架统一 · 多形态适配不再反复</div>
+<div class="tc" style="--c:var(--c3); --l:var(--l3);">AI 能力做进一方应用 · 端侧 AI、主动服务</div>
+</div></div>
+
+<div class="lab nw">支撑团队</div>
+<div><div class="sup">
+<div class="s"><b class="nw">美学（设计）</b><span>OS5 设计规范、控件和材质</span></div>
+<div class="s"><b class="nw">品质（测试）</b><span>测试前移，AI 设计测试用例</span></div>
+<div class="s"><b class="nw">用研</b><span>带 Demo 调研，提供横测满意度</span></div>
+<div class="s"><b class="nw">项目（SPM）</b><span>排版本节奏，跟踪依赖和风险</span></div>
+</div></div>
+
+<div class="lab nw">子赛道</div>
+<div><div class="base">
+<div class="k"><b class="nw">门店体验</b><span>门店演示机、MiShow</span></div>
+<div class="k"><b class="nw">设备管理</b><span>设置、换机、系统更新</span></div>
+<div class="k"><b class="nw">日程出行</b><span>日历、天气、时钟、出行助手</span></div>
+<div class="k"><b class="nw">通讯</b><span>电话、短信、联系人</span></div>
+</div></div>
+</div>
+</div></body></html>
