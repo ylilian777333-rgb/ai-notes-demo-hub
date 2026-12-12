@@ -1,0 +1,29 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><title>快慢两条发版节奏</title><style>@font-face { font-family: "MiSans"; font-weight: 400; src: local("MiSans Regular"), local("MiSans-Regular"); }
+@font-face { font-family: "MiSans"; font-weight: 500; src: local("MiSans Medium"), local("MiSans-Medium"); }
+@font-face { font-family: "MiSans"; font-weight: 700; src: local("MiSans Bold"), local("MiSans-Bold"); }
+:root { --ink:#1f2329; --ink-2:#4e5969; --ink-3:#8f959e; --line:#e5e6eb; --b:#2f6bff; --tb:#eef3ff; --bg:#f5f7fb; }
+* { box-sizing:border-box; margin:0; padding:0; }
+body { background:#fff; font-family:MiSans,"PingFang SC",sans-serif; color:var(--ink); -webkit-font-smoothing:antialiased; }
+#page { width:560px; padding:16px 16px 16px; background:#fff; }
+.nw { white-space:nowrap; }
+.note { margin-top:10px; font-size:13.5px; color:var(--ink-3); }
+.lane { display:grid; grid-template-columns:98px 1fr; align-items:center; column-gap:12px; height:58px; }
+.lane + .lane { margin-top:8px; }
+.lab b { display:block; font-size:16px; font-weight:700; }
+.lab span { display:block; margin-top:2px; font-size:13.5px; color:var(--ink-3); }
+.trk { position:relative; height:34px; border-radius:8px; background:var(--bg); border:1px solid var(--line); display:flex; align-items:center; padding:0 10px; }
+.fast { justify-content:space-between; }
+.fast i { display:block; width:22px; height:14px; border-radius:4px; background:var(--b); opacity:.85; }
+.slow .blk { height:14px; width:100%; border-radius:4px; background:#a9bfff; }
+.slow .blk span { position:relative; top:-1px; }
+.axis { display:grid; grid-template-columns:98px 1fr; column-gap:12px; margin-top:6px; }
+.axis div { display:flex; justify-content:space-between; font-size:12.5px; color:var(--ink-3); padding:0 10px; }
+.res { margin-top:12px; display:flex; gap:10px; }
+.res div { flex:1; background:var(--tb); border-radius:8px; padding:8px 12px; font-size:14.5px; color:var(--ink-2); }
+.res b { color:var(--ink); font-weight:700; }
+</style></head><body><div id="page">
+<div class="lane"><div class="lab"><b class="nw">快：每月一版</b><span class="nw">应用单独升级</span></div><div class="trk fast"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+<div class="lane"><div class="lab"><b class="nw">慢：跟大版本</b><span class="nw">整机一起升级</span></div><div class="trk slow"><div class="blk"></div></div></div>
+<div class="axis"><span></span><div><span>1 月</span><span>6 月</span><span>12 月</span></div></div>
+<div class="res"><div class="nw">应用升级成功率 <b>84.9% → 98.2%</b></div><div class="nw">同样人力多交付 <b>7 个版本</b></div></div>
+</div></body></html>
