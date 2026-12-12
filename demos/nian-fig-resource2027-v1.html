@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>一方应用体验赛道 · 2027 年人力怎么分</title><style>
+@font-face { font-family: "MiSans"; font-weight: 400; src: local("MiSans Regular"), local("MiSans-Regular"); }
+@font-face { font-family: "MiSans"; font-weight: 500; src: local("MiSans Medium"), local("MiSans-Medium"); }
+@font-face { font-family: "MiSans"; font-weight: 700; src: local("MiSans Bold"), local("MiSans-Bold"); }
+:root { --ink:#1f2329; --ink-2:#4e5969; --ink-3:#8f959e; --line:#e5e6eb;
+        --b:#2f6bff; --b2:#7ea0ff; --p:#7a5cff; --p2:#a996ff; --g:#0ea5a0; --n:#c2c8d2; --n2:#dfe3ea; }
+* { box-sizing:border-box; margin:0; padding:0; }
+body { background:#fff; font-family:MiSans,"PingFang SC",sans-serif; color:var(--ink); -webkit-font-smoothing:antialiased; }
+#page { width:1280px; padding:36px 56px 44px; background:#fff; }
+.nw { white-space:nowrap; }
+.top { display:flex; align-items:center; gap:14px; height:52px; padding:0 20px; border-radius:12px; background:#f5f7fb; border:1px solid var(--line); }
+.top b { font-size:18px; font-weight:700; }
+.top .kv { display:flex; align-items:baseline; gap:6px; font-size:14px; color:var(--ink-2); }
+.top .kv em { font-style:normal; font-size:18px; font-weight:700; color:var(--ink); }
+.top .sep { width:1px; height:20px; background:#dfe3ea; }
+.top .ok { margin-left:auto; font-size:13px; font-weight:500; color:#0a8f8b; background:#e8f7f6; border-radius:6px; padding:3px 10px; }
+.two { margin-top:14px; display:grid; grid-template-columns:1fr 1fr; column-gap:14px; }
+.pn { display:flex; flex-direction:column; background:#fff; border:1px solid var(--line); border-radius:12px; padding:20px 22px 18px; box-shadow:0 4px 14px rgba(31,35,41,.05); }
+.pt { display:flex; align-items:baseline; gap:10px; padding-bottom:14px; border-bottom:1px solid #eef0f3; }
+.pt b { font-size:19px; font-weight:700; }
+.pt span { font-size:14px; font-weight:500; color:var(--ink-3); }
+.rows { margin-top:12px; }
+.rows.even { flex:1; display:flex; flex-direction:column; justify-content:space-around; }
+.r.v { grid-template-columns:86px 1fr 92px 58px; height:40px; }
+.r .pm { font-size:13.5px; color:var(--ink-3); text-align:right; }
+.r { display:grid; grid-template-columns:118px 1fr 66px; align-items:center; column-gap:12px; height:34px; }
+.r .n { font-size:14.5px; font-weight:500; }
+.r .tr { position:relative; height:14px; border-radius:7px; background:#f2f4f7; overflow:hidden; }
+.r .tr i { position:absolute; left:0; top:0; bottom:0; border-radius:7px; background:var(--c); }
+.r .pc { font-size:14.5px; font-weight:700; text-align:right; }
+.r .pc small { display:block; font-size:12px; font-weight:400; color:var(--ink-3); line-height:14px; }
+.grp { display:grid; grid-template-columns:62px 1fr; column-gap:10px; }
+.grp + .grp { margin-top:6px; padding-top:6px; border-top:1px dashed #eceff3; }
+.gl { font-size:13px; font-weight:700; padding-top:9px; }
+.gb { color:var(--b); } .gp { color:var(--p); } .gg { color:#0a8f8b; } .gn { color:var(--ink-3); }
+.grp .r { grid-template-columns:150px 1fr 56px; }
+</style></head>
+<body><div id="page">
+<div class="top">
+  <b class="nw">2027 年人力</b>
+  <span class="sep"></span>
+  <span class="kv nw">需求<em>992.9</em>人月</span>
+  <span class="sep"></span>
+  <span class="kv nw">预算<em>992.5</em>人月</span>
+  <span class="ok nw">需求和预算基本打平</span>
+</div>
+<div class="two">
+  <div class="pn">
+    <div class="pt"><b class="nw">按版本分</b><span class="nw">对应 2027 年四个版本</span></div>
+    <div class="rows even">
+      <div class="r v" style="--c:var(--b2)"><span class="n nw">OS4.2</span><span class="tr"><i style="width:36.7%"></i></span><span class="pm nw">124 人月</span><span class="pc nw">12.5%</span></div>
+      <div class="r v" style="--c:var(--b)"><span class="n nw">OS5.0</span><span class="tr"><i style="width:100%"></i></span><span class="pm nw">338.8 人月</span><span class="pc nw">34.1%</span></div>
+      <div class="r v" style="--c:var(--p)"><span class="n nw">OS5.0.1</span><span class="tr"><i style="width:65.7%"></i></span><span class="pm nw">222.1 人月</span><span class="pc nw">22.4%</span></div>
+      <div class="r v" style="--c:var(--p2)"><span class="n nw">OS6.0</span><span class="tr"><i style="width:41.3%"></i></span><span class="pm nw">140 人月</span><span class="pc nw">14.1%</span></div>
+      <div class="r v" style="--c:var(--n)"><span class="n nw">对外分摊</span><span class="tr"><i style="width:49.6%"></i></span><span class="pm nw">168 人月</span><span class="pc nw">16.9%</span></div>
+    </div>
+  </div>
+  <div class="pn">
+    <div class="pt"><b class="nw">按投入方向分</b><span class="nw">对应战略屋三个方向</span></div>
+    <div class="rows">
+      <div class="grp"><span class="gl gb nw">基础体验</span><div>
+        <div class="r" style="--c:var(--b)"><span class="n nw">自身赛道维护</span><span class="tr"><i style="width:100%"></i></span><span class="pc nw">39.6%</span></div>
+        <div class="r" style="--c:var(--b2)"><span class="n nw">三方基础体验</span><span class="tr"><i style="width:43.4%"></i></span><span class="pc nw">17.2%</span></div>
+      </div></div>
+      <div class="grp"><span class="gl gp nw">AI</span><div>
+        <div class="r" style="--c:var(--p)"><span class="n nw">OS5 AI 竞争力</span><span class="tr"><i style="width:37.4%"></i></span><span class="pc nw">14.8%</span></div>
+      </div></div>
+      <div class="grp"><span class="gl gg nw">满意度</span><div>
+        <div class="r" style="--c:var(--g)"><span class="n nw">美学</span><span class="tr"><i style="width:14.6%"></i></span><span class="pc nw">5.8%</span></div>
+        <div class="r" style="--c:var(--g)"><span class="n nw">OS4 易用性</span><span class="tr"><i style="width:9.1%"></i></span><span class="pc nw">3.6%</span></div>
+      </div></div>
+      <div class="grp"><span class="gl gn nw">其他</span><div>
+        <div class="r" style="--c:var(--n)"><span class="n nw">机动研发预留</span><span class="tr"><i style="width:30.3%"></i></span><span class="pc nw">12%</span></div>
+        <div class="r" style="--c:var(--n)"><span class="n nw">三方、整机和国际</span><span class="tr"><i style="width:12.1%"></i></span><span class="pc nw">4.8%</span></div>
+        <div class="r" style="--c:var(--n)"><span class="n nw">IoT 和 P2</span><span class="tr"><i style="width:5.1%"></i></span><span class="pc nw">2.0%</span></div>
+      </div></div>
+    </div>
+  </div>
+</div>
+</div></body></html>
