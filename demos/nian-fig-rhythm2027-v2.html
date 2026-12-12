@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>一方应用体验赛道 · 2027 年版本节奏 v2</title><style>
+@font-face { font-family: "MiSans"; font-weight: 400; src: local("MiSans Regular"), local("MiSans-Regular"); }
+@font-face { font-family: "MiSans"; font-weight: 500; src: local("MiSans Medium"), local("MiSans-Medium"); }
+@font-face { font-family: "MiSans"; font-weight: 700; src: local("MiSans Bold"), local("MiSans-Bold"); }
+:root { --ink:#1f2329; --ink-2:#4e5969; --ink-3:#8f959e; --line:#e5e6eb; --b:#2f6bff; --p:#7a5cff; --tb:#eef3ff; --tp:#f2eeff; }
+* { box-sizing:border-box; margin:0; padding:0; }
+body { background:#fff; font-family:MiSans,"PingFang SC",sans-serif; color:var(--ink); -webkit-font-smoothing:antialiased; }
+#page { width:1280px; padding:36px 56px 44px; background:#fff; }
+.nw { white-space:nowrap; }
+.g { display:grid; grid-template-columns:1fr 1.32fr 1.05fr 0.95fr; column-gap:14px; }
+.bar { position:relative; height:64px; border-radius:14px; background:linear-gradient(90deg,#4f7dff 0%, #6a6fff 55%, #7b63ff 100%); color:#fff; }
+.bar .h { position:absolute; top:0; bottom:0; display:flex; align-items:center; gap:12px; padding:0 22px; }
+.bar .h b { font-size:20px; font-weight:700; letter-spacing:.5px; }
+.bar .h span { font-size:14.5px; font-weight:500; opacity:.92; }
+.bar .split { position:absolute; top:12px; bottom:12px; width:1px; background:rgba(255,255,255,.45); }
+.mile { position:absolute; top:-13px; transform:translateX(-50%); font-size:12.5px; font-weight:700; color:var(--b); background:#fff; border:1.5px solid #c9d8ff; border-radius:999px; padding:2px 10px; line-height:18px; white-space:nowrap; box-shadow:0 2px 8px rgba(47,107,255,.12); }
+.cards { margin-top:16px; }
+.c { position:relative; overflow:hidden; background:#fff; border:1px solid var(--line); border-radius:12px; padding:20px 18px 16px; box-shadow:0 4px 14px rgba(31,35,41,.05); display:flex; flex-direction:column; }
+.c::before { content:""; position:absolute; left:0; right:0; top:0; height:4px; background:var(--k); }
+.c.b { --k:var(--b); --t:var(--tb); } .c.p { --k:var(--p); --t:var(--tp); }
+.v { font-size:26px; font-weight:700; line-height:32px; color:var(--k); letter-spacing:.3px; }
+.w { margin-top:6px; display:inline-block; align-self:flex-start; font-size:13px; font-weight:500; color:var(--k); background:var(--t); border-radius:6px; padding:2px 8px; line-height:18px; }
+.ls { margin-top:14px; flex:1; }
+.it { position:relative; padding-left:14px; font-size:14.5px; line-height:22px; }
+.it + .it { margin-top:8px; }
+.it::before { content:""; position:absolute; left:0; top:8px; width:6px; height:6px; border-radius:50%; background:var(--k); opacity:.85; }
+.note { margin-top:14px; padding-top:10px; border-top:1px dashed #e1e5ec; font-size:12.5px; line-height:18px; color:var(--ink-3); }
+</style></head>
+<body><div id="page">
+<div class="bar" id="bar">
+  <div class="h" id="h1"><b class="nw">2027 上半年</b><span class="nw">先保 OS4.2 和 OS5.0</span></div>
+  <div class="split" id="split"></div>
+  <div class="h" id="h2"><b class="nw">2027 下半年</b><span class="nw">OS5.0.1 补齐，OS6.0 开始</span></div>
+  <div class="mile" id="mile">7/15 OS5 发布</div>
+</div>
+<div class="g cards" id="cards">
+  <div class="c b">
+    <div class="v nw">OS4.2</div>
+    <div class="w nw">1–3 月</div>
+    <div class="ls">
+      <div class="it nw">通话摘要、AI 身份识别、AI 代接</div>
+      <div class="it nw">OS4 满意度需求双月交付</div>
+      <div class="it nw">设置 AI 搜索，争取提到 OS4.2</div>
+    </div>
+    <div class="note">OS4 用户先用上，不用等 OS5</div>
+  </div>
+  <div class="c b">
+    <div class="v nw">OS5.0</div>
+    <div class="w nw">4 月一期 · 7/15 发布</div>
+    <div class="ls">
+      <div class="it nw">日程出行 AI App 一期</div>
+      <div class="it nw">日程进建议卡、锁屏和超级岛</div>
+      <div class="it nw">设置 AI 搜索、系统管理助手二期</div>
+      <div class="it nw">换机支持 160MHz、有线和鸿蒙</div>
+      <div class="it nw">天气、日历、时钟美学统一</div>
+      <div class="it nw">Google 和运营商要求的需求</div>
+    </div>
+  </div>
+  <div class="c p">
+    <div class="v nw">OS5.0.1</div>
+    <div class="w nw">下半年</div>
+    <div class="ls">
+      <div class="it nw">日程出行 AI App 二期</div>
+      <div class="it nw">端侧通话摘要，默认开启</div>
+      <div class="it nw">三方 IM 通用接口</div>
+      <div class="it nw">用机助手功能问答</div>
+      <div class="it nw">黄页反查、3D 世界时钟</div>
+    </div>
+    <div class="note">其中 5 项从上半年挪来，先保 OS5.0</div>
+  </div>
+  <div class="c p">
+    <div class="v nw">OS6.0</div>
+    <div class="w nw">下半年 · 规划</div>
+    <div class="ls">
+      <div class="it nw">日历、天气技术调研</div>
+      <div class="it nw">通讯、设备管理技术调研</div>
+      <div class="it nw">过 OS6.0 TR 评审</div>
+    </div>
+  </div>
+</div>
+<script>
+// 顶条按下面四张卡对齐：上半年盖住前两张，下半年盖住后两张
+const cs = document.querySelectorAll('#cards .c');
+const bar = document.getElementById('bar').getBoundingClientRect();
+const x0 = cs[0].getBoundingClientRect().left - bar.left;
+const mid = (cs[1].getBoundingClientRect().right + cs[2].getBoundingClientRect().left) / 2 - bar.left;
+const h1 = document.getElementById('h1'), h2 = document.getElementById('h2');
+h1.style.left = '0px'; h1.style.width = mid + 'px';
+h2.style.left = mid + 'px'; h2.style.right = '0px';
+document.getElementById('split').style.left = mid + 'px';
+document.getElementById('mile').style.left = mid + 'px';
+</script>
+</div></body></html>
