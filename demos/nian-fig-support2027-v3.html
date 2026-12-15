@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>一方应用体验赛道 · 2027 依赖和支撑 v3（四项排成一行，每张卡两条动作、两条产出）</title><style>
+@font-face { font-family: "MiSans"; font-weight: 400; src: local("MiSans Regular"), local("MiSans-Regular"); }
+@font-face { font-family: "MiSans"; font-weight: 500; src: local("MiSans Medium"), local("MiSans-Medium"); }
+@font-face { font-family: "MiSans"; font-weight: 700; src: local("MiSans Bold"), local("MiSans-Bold"); }
+:root { --ink:#1f2329; --ink-2:#4e5969; --ink-3:#8f959e; --line:#e5e6eb;
+        --c1:#2f6bff; --t1:#eef3ff; --l1:#d3e0ff;
+        --c2:#0ea5a0; --t2:#e8f7f6; --l2:#c3ebe8;
+        --c3:#7a5cff; --t3:#f2eeff; --l3:#ddd3ff; }
+* { box-sizing:border-box; margin:0; padding:0; }
+body { background:#fff; font-family:MiSans,"PingFang SC",sans-serif; color:var(--ink); -webkit-font-smoothing:antialiased; }
+#page { width:1200px; padding:30px 34px 34px; background:#fff; }
+.nw { white-space:nowrap; }
+.wrap { display:grid; grid-template-columns:72px repeat(4, 1fr); column-gap:12px; }
+.lab { grid-column:1; display:flex; align-items:center; justify-content:flex-end; font-size:16px; font-weight:700; color:var(--ink-3); line-height:1.35; }
+.band { grid-column:2 / 6; grid-row:1; display:flex; align-items:center; justify-content:center; gap:14px; padding:16px 18px; background:var(--t1); border:1px solid var(--l1); border-radius:12px; }
+.gp { font-size:19px; font-weight:700; line-height:1.4; padding:6px 20px; border-radius:999px; background:#fff; border:1px solid var(--l); color:var(--c); }
+.link { grid-column:2 / 6; grid-row:2; display:flex; align-items:center; gap:10px; margin:12px 0; font-size:16px; font-weight:500; color:var(--ink-2); }
+.link::before, .link::after { content:""; flex:1; height:1px; background:var(--line); }
+.card { grid-row:3 / span 3; display:grid; grid-template-rows:subgrid; position:relative; overflow:hidden; background:#fff; border:1px solid var(--line); border-radius:12px; padding:16px 14px 14px; box-shadow:0 4px 14px rgba(31,35,41,.05); }
+.card .bar { position:absolute; left:0; top:0; right:0; height:4px; background:var(--c1); }
+.tag { font-size:15px; font-weight:500; color:var(--c1); letter-spacing:.5px; }
+.ttl { margin-top:4px; font-size:19px; font-weight:700; line-height:1.4; }
+.done, .sub { border-radius:10px; padding:10px 12px 12px; }
+.done { margin-top:12px; background:#f6f7f9; }
+.sub { margin-top:10px; background:var(--t1); }
+.li { margin-top:8px; font-size:17px; line-height:1.5; padding-left:14px; position:relative; }
+.li:first-child { margin-top:0; }
+.li::before { content:""; position:absolute; left:0; top:11px; width:6px; height:6px; border-radius:50%; background:var(--ink-3); }
+.sub .li::before { background:var(--c1); }
+</style></head>
+<body><div id="page">
+<div class="wrap">
+  <div class="lab nw" style="grid-row:1">战略目标</div>
+  <div class="band">
+    <div class="gp nw" style="--c:var(--c1); --l:var(--l1);">稳定流畅</div>
+    <div class="gp nw" style="--c:var(--c2); --l:var(--l2);">易用贴心</div>
+    <div class="gp nw" style="--c:var(--c3); --l:var(--l3);">AI 让服务主动找到用户</div>
+  </div>
+  <div class="link nw">用研、技术、美学、质量四项支撑这三块</div>
+
+  <div class="lab nw" style="grid-row:3">四项支撑</div>
+  <div class="lab nw" style="grid-row:4">重点动作</div>
+  <div class="lab nw" style="grid-row:5">预期产出</div>
+
+  <div class="card" style="grid-column:2"><div class="bar"></div>
+    <div class="hd"><div class="tag nw">用研</div><div class="ttl nw">方案先找用户验证</div></div>
+    <div class="done">
+      <div class="li nw">定方案前带 Demo 调研</div>
+      <div class="li nw">满意度目标和用研定</div></div>
+    <div class="sub">
+      <div class="li nw">重点需求都有调研结论</div>
+      <div class="li nw">每个节点出横测满意度</div></div>
+  </div>
+
+  <div class="card" style="grid-column:3"><div class="bar"></div>
+    <div class="hd"><div class="tag nw">技术</div><div class="ttl nw">问题拦在进版前</div></div>
+    <div class="done">
+      <div class="li nw">多形态页面一套框架</div>
+      <div class="li nw">AI 审代码、分派问题单</div></div>
+    <div class="sub">
+      <div class="li nw">进版前拦截率提到 50%</div>
+      <div class="li nw">AI 审查覆盖 100%</div></div>
+  </div>
+
+  <div class="card" style="grid-column:4"><div class="bar"></div>
+    <div class="hd"><div class="tag nw">美学</div><div class="ttl nw">设计跟上 OS5 新规范</div></div>
+    <div class="done">
+      <div class="li nw">设计变量（Token）刷新</div>
+      <div class="li nw">MIUIX 控件材质接入</div></div>
+    <div class="sub">
+      <div class="li nw">控件和材质覆盖 94%</div>
+      <div class="li nw">Token 接入覆盖率 80%</div></div>
+  </div>
+
+  <div class="card" style="grid-column:5"><div class="bar"></div>
+    <div class="hd"><div class="tag nw">质量</div><div class="ttl nw">测试前移，过滤无效问题</div></div>
+    <div class="done">
+      <div class="li nw">测试人手往前移</div>
+      <div class="li nw">AI 过滤重复无效问题</div></div>
+    <div class="sub">
+      <div class="li nw">前段拦截率至少 85%</div>
+      <div class="li nw">无效问题低于 15%</div></div>
+  </div>
+</div>
+</div></body></html>
