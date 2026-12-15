@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>一方应用体验赛道 · 2026 年战略屋 v8（工程效能写 7 周一个迭代，拦截改成进版前）</title><style>
+@font-face { font-family: "MiSans"; font-weight: 400; src: local("MiSans Regular"), local("MiSans-Regular"); }
+@font-face { font-family: "MiSans"; font-weight: 500; src: local("MiSans Medium"), local("MiSans-Medium"); }
+@font-face { font-family: "MiSans"; font-weight: 700; src: local("MiSans Bold"), local("MiSans-Bold"); }
+:root { --ink:#1f2329; --ink-2:#4e5969; --ink-3:#8f959e; --line:#e5e6eb; --c:#2f6bff; --t:#eef3ff; }
+* { box-sizing:border-box; margin:0; padding:0; }
+body { background:#fff; font-family:MiSans,"PingFang SC",sans-serif; color:var(--ink); -webkit-font-smoothing:antialiased; }
+#page { width:1440px; padding:30px 34px 34px; background:#fff; }
+.nw { white-space:nowrap; }
+.wrap { display:grid; grid-template-columns:104px 1fr; row-gap:14px; }
+.lab { display:flex; align-items:center; justify-content:flex-end; padding-right:14px; font-size:15px; font-weight:700; color:var(--ink-3); text-align:right; }
+.roof { position:relative; height:140px; }
+.roof svg { position:absolute; left:0; top:0; }
+.roof .txt { position:absolute; left:0; right:0; top:44px; text-align:center; color:#fff; }
+.pill { display:inline-block; font-size:14px; font-weight:500; border:1px solid rgba(255,255,255,.7); border-radius:999px; padding:2px 13px; letter-spacing:2px; background:rgba(255,255,255,.12); }
+.goal { margin-top:10px; font-size:31px; font-weight:700; line-height:44px; letter-spacing:1px; }
+.card { position:relative; overflow:hidden; background:#fff; border:1px solid var(--line); border-radius:12px; padding:16px 14px 14px; box-shadow:0 4px 14px rgba(31,35,41,.05); }
+.card .bar { position:absolute; left:0; top:0; right:0; height:4px; background:var(--c); }
+.tag { font-size:19px; font-weight:700; color:var(--c); letter-spacing:.5px; }
+.tag small { margin-left:8px; font-size:14px; font-weight:500; color:var(--ink-3); letter-spacing:0; }
+.top { margin:0 22px; }
+.top .two { display:grid; grid-template-columns:1.6fr 1fr; column-gap:12px; margin-top:12px; }
+.cols { display:grid; grid-template-columns:repeat(4, 1fr); column-gap:12px; margin:0 22px; }
+.cols .card { display:flex; flex-direction:column; }
+.done, .sub { border-radius:10px; padding:10px 12px 12px; }
+.done { background:#f6f7f9; }
+.sub { background:var(--t); }
+.cols .done { margin-top:12px; }
+.cols .sub { flex:1; margin-top:10px; }
+.st { font-size:15px; font-weight:700; color:var(--ink-2); }
+.sub .st { color:var(--c); }
+.li { margin-top:7px; font-size:14px; line-height:1.5; padding-left:13px; position:relative; white-space:nowrap; }
+.li::before { content:""; position:absolute; left:0; top:9px; width:5px; height:5px; border-radius:50%; background:var(--ink-3); }
+.sub .li::before { background:var(--c); }
+.link { margin:0 22px; display:flex; align-items:center; gap:10px; font-size:14px; font-weight:500; color:var(--ink-2); }
+.link::before, .link::after { content:""; flex:1; height:1px; background:var(--line); }
+</style></head>
+<body><div id="page">
+<div class="wrap">
+  <div class="lab nw"></div>
+  <div><div class="roof"><svg width="1268" height="140" viewBox="0 0 1268 140">
+    <defs><linearGradient id="rg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4f7dff"/><stop offset="1" stop-color="#7b63ff"/></linearGradient></defs>
+    <path d="M 0 140 L 604.0 12 Q 634.0 -4 664.0 12 L 1268 140 Z" fill="url(#rg)"/>
+  </svg><div class="txt"><div class="pill nw">2026年战略目标</div><div class="goal nw">一方应用流畅好用，常用功能一句话就能用</div></div></div></div>
+
+  <div class="lab nw">总目标</div>
+  <div><div class="card top"><div class="bar"></div>
+    <div class="tag nw">满意度<small>好用</small></div>
+    <div class="two">
+      <div class="done"><div class="st nw">做到了</div>
+        <div class="li nw">8 个一方应用全部达到 OS4 目标，门店顾客 NSS 72.7</div>
+        <div class="li nw">系统设置 10.2% → 22.8%，一年翻了一倍多</div>
+        <div class="li nw">横测名次往前：短信第 5 → 第 2，日历第 4 → 第 2，天气第 4 → 第 3</div></div>
+      <div class="sub"><div class="st nw">还差</div>
+        <div class="li nw">还没有一个应用排第一</div>
+        <div class="li nw">设置、换机、时钟第 5，出行助手第 6</div></div>
+    </div>
+  </div></div>
+
+  <div class="lab nw"></div>
+  <div class="link nw">下面四件事支撑满意度</div>
+
+  <div class="lab nw">四件事</div>
+  <div><div class="cols">
+    <div class="card"><div class="bar"></div>
+      <div class="tag nw">基础体验<small>流畅</small></div>
+      <div class="done"><div class="st nw">做到了</div>
+        <div class="li nw">流畅都比对标机高 18%</div>
+        <div class="li nw">高中低端达标率 96.5%、90%、81%</div></div>
+      <div class="sub"><div class="st nw">还差</div>
+        <div class="li nw">中低端机用久了，内存比竞品多</div></div>
+    </div>
+    <div class="card"><div class="bar"></div>
+      <div class="tag nw">产品竞争力<small>一句话就能用</small></div>
+      <div class="done"><div class="st nw">做到了</div>
+        <div class="li nw">设置、日程能力支持超级小爱调用</div>
+        <div class="li nw">97% 的设置说一句话就能改</div></div>
+      <div class="sub"><div class="st nw">还差</div>
+        <div class="li nw">云端通话摘要开启率约 2%</div>
+        <div class="li nw">设置搜索一次成功率 24.9%</div></div>
+    </div>
+    <div class="card"><div class="bar"></div>
+      <div class="tag nw">质量</div>
+      <div class="done"><div class="st nw">做到了</div>
+        <div class="li nw">撤包率 6.3% → 0，遗留问题少 70%</div>
+        <div class="li nw">缺陷密度 19.3 → 10.24</div></div>
+      <div class="sub"><div class="st nw">还差</div>
+        <div class="li nw">进版前发现的问题只占 26.6%</div></div>
+    </div>
+    <div class="card"><div class="bar"></div>
+      <div class="tag nw">工程效能</div>
+      <div class="done"><div class="st nw">做到了</div>
+        <div class="li nw">7 周一个迭代，应用和整机分开发版</div>
+        <div class="li nw">进版率 100%，变更率 15% → 4.5%</div></div>
+      <div class="sub"><div class="st nw">还差</div>
+        <div class="li nw">AI 效果测一轮要 2 周</div></div>
+    </div>
+  </div></div>
+</div>
+</div></body></html>
