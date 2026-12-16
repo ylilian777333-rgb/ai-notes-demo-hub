@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>一方应用体验赛道 · 设备管理研发月度人力负载（照研发看板 12/16 更新的数重画，v2）</title><style>
+@font-face { font-family: "MiSans"; font-weight: 400; src: local("MiSans Regular"), local("MiSans-Regular"); }
+@font-face { font-family: "MiSans"; font-weight: 500; src: local("MiSans Medium"), local("MiSans-Medium"); }
+@font-face { font-family: "MiSans"; font-weight: 700; src: local("MiSans Bold"), local("MiSans-Bold"); }
+:root { --ink:#1f2329; --ink-2:#4e5969; --ink-3:#8f959e; --line:#e5e6eb; --a:#3b6fe0; --n:#22b8b0; --hot:#e8743b; }
+* { box-sizing:border-box; margin:0; padding:0; }
+body { background:#fff; font-family:MiSans,"PingFang SC",sans-serif; color:var(--ink); -webkit-font-smoothing:antialiased; }
+#page { width:560px; padding:18px 18px 14px; background:#fff; }
+.hd { display:flex; align-items:baseline; justify-content:space-between; }
+.ttl { font-size:17px; font-weight:700; }
+.lg { display:flex; gap:14px; font-size:12.5px; color:var(--ink-2); }
+.lg i { display:inline-block; width:14px; height:3px; border-radius:2px; vertical-align:middle; margin-right:5px; }
+svg text { font-family:MiSans,"PingFang SC",sans-serif; }
+.rate { display:grid; grid-template-columns:repeat(5, 1fr); margin:2px 0 0 34px; width:500px; }
+.rate div { text-align:center; font-size:13px; font-weight:700; color:var(--ink-3); }
+.rate div.hot { color:var(--hot); }
+.rate span { display:block; font-size:11.5px; font-weight:400; color:var(--ink-3); }
+.ft { margin-top:8px; font-size:11.5px; color:var(--ink-3); }
+</style></head>
+<body><div id="page">
+  <div class="hd"><div class="ttl">设备管理研发 · 月度人力负载</div>
+    <div class="lg"><span><i style="background:var(--a)"></i>可分配人力</span><span><i style="background:var(--n)"></i>需要的人力</span></div></div>
+  <svg id="ch" width="524" height="196" viewBox="0 0 524 196"></svg>
+  <div class="rate" id="rate"></div>
+  <div class="ft">负载 = 需要的人力 ÷ 可分配人力；数来自设备管理研发的人力看板</div>
+</div>
+<script>
+const M = ['2026-12', '2027-01', '2027-02', '2027-03', '2027-04'];
+const A = [286, 273, 182, 286, 286], N = [291.2, 308.1, 191.4, 322.6, 297.3];  // 12/16 研发看板更新后的数
+const svg = document.getElementById('ch'), ns = 'http://www.w3.org/2000/svg';
+const L = 34, W = 500, T = 14, H = 150, max = 400;
+const x = i => L + W / 5 * (i + 0.5), y = v => T + H - v / max * H;
+const el = (t, a, txt) => { const e = document.createElementNS(ns, t); for (const k in a) e.setAttribute(k, a[k]); if (txt != null) e.textContent = txt; svg.appendChild(e); return e; };
+[0, 100, 200, 300, 400].forEach(v => { el('line', {x1: L, x2: L + W, y1: y(v), y2: y(v), stroke: '#eef0f3', 'stroke-width': 1});
+  el('text', {x: L - 8, y: y(v) + 4, 'font-size': 11, fill: '#8f959e', 'text-anchor': 'end'}, v); });
+const path = arr => arr.map((v, i) => (i ? 'L' : 'M') + x(i).toFixed(1) + ' ' + y(v).toFixed(1)).join(' ');
+el('path', {d: path(N), fill: 'none', stroke: '#22b8b0', 'stroke-width': 2.5, 'stroke-linejoin': 'round'});
+el('path', {d: path(A), fill: 'none', stroke: '#3b6fe0', 'stroke-width': 2.5, 'stroke-linejoin': 'round'});
+N.forEach((v, i) => { el('circle', {cx: x(i), cy: y(v), r: 3.5, fill: '#22b8b0'}); });
+A.forEach((v, i) => { el('circle', {cx: x(i), cy: y(v), r: 3.5, fill: '#3b6fe0'}); });
+N.forEach((v, i) => { const up = v >= A[i];
+  el('text', {x: x(i), y: y(v) + (up ? -9 : 16), 'font-size': 12, fill: '#1a9e97', 'text-anchor': 'middle', 'font-weight': 500}, v);
+  el('text', {x: x(i), y: y(A[i]) + (up ? 16 : -9), 'font-size': 12, fill: '#3b6fe0', 'text-anchor': 'middle', 'font-weight': 500}, A[i]); });
+M.forEach((m, i) => el('text', {x: x(i), y: T + H + 18, 'font-size': 11.5, fill: '#8f959e', 'text-anchor': 'middle'}, m));
+const r = document.getElementById('rate');
+N.forEach((v, i) => { const p = v / A[i] * 100; const d = document.createElement('div'); if (p > 100) d.className = 'hot';
+  d.innerHTML = Math.round(p) + '%<span>负载</span>'; r.appendChild(d); });
+</script>
+</body></html>
