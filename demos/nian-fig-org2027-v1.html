@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>一方应用体验赛道 · 2027 年组织战斗力 v1</title><style>
+@font-face { font-family: "MiSans"; font-weight: 400; src: local("MiSans Regular"), local("MiSans-Regular"); }
+@font-face { font-family: "MiSans"; font-weight: 500; src: local("MiSans Medium"), local("MiSans-Medium"); }
+@font-face { font-family: "MiSans"; font-weight: 700; src: local("MiSans Bold"), local("MiSans-Bold"); }
+:root { --ink:#1f2329; --ink-2:#4e5969; --ink-3:#8f959e; --line:#e5e6eb; --c:#2f6bff; --t:#eef3ff; }
+* { box-sizing:border-box; margin:0; padding:0; }
+body { background:#fff; font-family:MiSans,"PingFang SC",sans-serif; color:var(--ink); -webkit-font-smoothing:antialiased; }
+#page { width:1200px; padding:28px 34px 32px; background:#fff; }
+.nw { white-space:nowrap; }
+.cards { display:grid; grid-template-columns:repeat(3, 1fr); column-gap:18px;
+         grid-template-rows:auto auto auto auto auto; }
+.card { min-width:0; position:relative; overflow:hidden; display:grid; grid-row:span 5; grid-template-rows:subgrid;
+        background:#fff; border:1px solid var(--line); border-radius:14px; padding:20px 18px 18px;
+        box-shadow:0 4px 14px rgba(31,35,41,.05); }
+.card .bar { position:absolute; left:0; top:0; right:0; height:4px; background:var(--c); }
+.tag { font-size:16px; font-weight:500; color:var(--c); letter-spacing:.5px; }
+.ttl { margin-top:4px; font-size:23px; font-weight:700; line-height:1.35; }
+.box { margin-top:14px; border-radius:10px; padding:12px 14px 13px; }
+.box.now { background:#f5f6f8; }
+.box.next { margin-top:0; background:var(--t); }
+.box .st { font-size:15px; font-weight:700; letter-spacing:1px; color:var(--ink-3); }
+.box.next .st { color:var(--c); }
+.li { margin-top:7px; font-size:17.5px; line-height:1.5; padding-left:13px; position:relative; white-space:nowrap; }
+.li::before { content:""; position:absolute; left:0; top:11px; width:6px; height:6px; border-radius:50%; background:#b3bdd1; }
+.box.next .li::before { background:var(--c); }
+.arrow { display:flex; justify-content:center; align-items:center; height:30px; color:#9fb4e6; font-size:20px; line-height:20px; }
+</style></head>
+<body><div id="page">
+<div class="cards">
+
+<div class="card"><div class="bar"></div>
+  <div class="tag nw">继承</div>
+  <div class="ttl nw">好的做法继续用</div>
+  <div class="box now"><div class="st nw">今年</div>
+    <div class="li">7 周一个迭代，全年零质量异常</div>
+    <div class="li">先出 Demo 再调研、再定方案</div></div>
+  <div class="arrow">↓</div>
+  <div class="box next"><div class="st nw">2027</div>
+    <div class="li">交付节奏不变</div>
+    <div class="li">先出 Demo 成为赛道固定验证方式</div></div>
+</div>
+
+<div class="card"><div class="bar"></div>
+  <div class="tag nw">对用户效果负责</div>
+  <div class="ttl nw">按效果验收，不只看上线</div>
+  <div class="box now"><div class="st nw">今年</div>
+    <div class="li">验收只看功能上线</div>
+    <div class="li">两项 AI 功能延到 OS4.2</div></div>
+  <div class="arrow">↓</div>
+  <div class="box next"><div class="st nw">2027</div>
+    <div class="li">三个 Agent 都按效果指标验收</div>
+    <div class="li">搜索、行程识别、摘要都定了目标</div></div>
+</div>
+
+<div class="card"><div class="bar"></div>
+  <div class="tag nw">AI 进入全流程</div>
+  <div class="ttl nw">产品、研发、测试都用 AI 提速</div>
+  <div class="box now"><div class="st nw">今年</div>
+    <div class="li">产品用 AI 做了 75 个 Demo</div>
+    <div class="li">AI 分派问题单准确率 75.8%</div></div>
+  <div class="arrow">↓</div>
+  <div class="box next"><div class="st nw">2027</div>
+    <div class="li">质量内建，代码 100% 经 AI 审查</div>
+    <div class="li">AI 功能测试 2 周缩到 2–3 天</div></div>
+</div>
+
+</div>
+</div></body></html>
