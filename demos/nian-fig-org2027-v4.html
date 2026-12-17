@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>一方应用体验赛道 · 组织战斗力 v4（按战斗类型）</title>
+<style>
+@font-face { font-family: "MiSans"; font-weight: 400; src: local("MiSans Regular"), local("MiSans-Regular"); }
+@font-face { font-family: "MiSans"; font-weight: 500; src: local("MiSans Medium"), local("MiSans-Medium"); }
+@font-face { font-family: "MiSans"; font-weight: 700; src: local("MiSans Bold"), local("MiSans-Bold"); }
+:root { --ink:#1f2329; --ink-2:#4e5969; --ink-3:#8f959e; --c:#2f6bff; --tile:#f4f6fa; --tile-c:#eef3ff; }
+* { box-sizing:border-box; margin:0; padding:0; }
+body { background:#fff; font-family:MiSans,"PingFang SC",sans-serif; color:var(--ink); -webkit-font-smoothing:antialiased; }
+#page { width:1200px; padding:28px 30px 30px; background:#fff; }
+.head { font-size:21px; font-weight:700; line-height:1.4; color:var(--ink); margin-bottom:20px; }
+.m { display:grid; grid-template-columns:86px repeat(4, 1fr); column-gap:12px; row-gap:12px; }
+.role { padding:0 4px 2px; min-width:0; }
+.name { font-size:24px; font-weight:700; line-height:1.3; color:var(--c); white-space:nowrap; }
+.who { margin-top:4px; font-size:16px; line-height:1.45; color:var(--ink-3); white-space:nowrap; }
+.lab { display:flex; align-items:center; font-size:17px; font-weight:700; color:var(--ink-2); white-space:nowrap; padding-left:2px; }
+.card { min-width:0; background:var(--tile); border-radius:14px; padding:16px 14px 16px 16px; }
+.card.y27 { background:var(--tile-c); }
+.li { font-size:17px; line-height:1.5; padding-left:12px; position:relative; white-space:nowrap; }
+.li + .li { margin-top:6px; }
+.li::before { content:""; position:absolute; left:0; top:11px; width:6px; height:6px; border-radius:50%; background:var(--c); }
+.t { font-size:17px; line-height:1.5; white-space:nowrap; }
+.d { font-size:17px; font-weight:700; line-height:1.5; color:var(--ink); white-space:nowrap; margin-bottom:4px; }
+</style>
+</head>
+<body>
+<div id="page">
+  <div class="head">这支队伍今年打赢过的四类仗，2027 年接着打</div>
+  <div class="m">
+    <div></div>
+    <div class="role"><div class="name">攻坚战</div><div class="who">最难的体验指标拿下</div></div>
+    <div class="role"><div class="name">持久战</div><div class="who">用户反馈的问题逐个解决</div></div>
+    <div class="role"><div class="name">突破战</div><div class="who">AI 从 0 到 1 做出来</div></div>
+    <div class="role"><div class="name">速决战</div><div class="who">接手一个月带赛道过 TR3</div></div>
+
+    <div class="lab">谁来打</div>
+    <div class="card"><div class="t">基础体验虚拟小组</div></div>
+    <div class="card"><div class="t">四个子赛道产研</div></div>
+    <div class="card"><div class="t">三个 Agent 产研团队</div></div>
+    <div class="card"><div class="t">赛道班子</div></div>
+
+    <div class="lab">打赢了什么</div>
+    <div class="card"><div class="li">牵引 30+ 业务一起改</div><div class="li">流畅度比对标机高 18%</div></div>
+    <div class="card"><div class="li">落地 30+ 个易用性需求</div><div class="li">8 个应用满意度全部达标</div></div>
+    <div class="card"><div class="li">三个 Agent 从 0 到 1</div><div class="li">74 个工具接入小爱</div></div>
+    <div class="card"><div class="li">9 个 IR、44 个 SR 全部基线</div><div class="li">腾出 24.5 人月保过点</div></div>
+
+    <div class="lab">2027 年</div>
+    <div class="card y27"><div class="d">稳定流畅</div><div class="t">中低端机按旗舰标准做</div></div>
+    <div class="card y27"><div class="d">易用贴心</div><div class="t">满意度在今年基础上提升</div></div>
+    <div class="card y27"><div class="d">AI 竞争力</div><div class="t">三个 Agent 按效果验收</div></div>
+    <div class="card y27"><div class="d">OS5 交付</div><div class="t">AI 测试 2 周 → 2–3 天</div></div>
+  </div>
+</div>
+</body>
+</html>
