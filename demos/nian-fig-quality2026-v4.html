@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>一方应用体验赛道 · 2026 版本质量 v4（OS4 对比 OS3，一方口径，郭斌那张表）</title><style>
+@font-face { font-family: "MiSans"; font-weight: 400; src: local("MiSans Regular"), local("MiSans-Regular"); }
+@font-face { font-family: "MiSans"; font-weight: 500; src: local("MiSans Medium"), local("MiSans-Medium"); }
+@font-face { font-family: "MiSans"; font-weight: 700; src: local("MiSans Bold"), local("MiSans-Bold"); }
+:root { --ink:#1f2329; --ink-2:#4e5969; --ink-3:#8f959e; --line:#e5e6eb; --c:#2f6bff; --old:#c9cdd4; --t:#eef3ff; }
+* { box-sizing:border-box; margin:0; padding:0; }
+body { background:#fff; font-family:MiSans,"PingFang SC",sans-serif; color:var(--ink); -webkit-font-smoothing:antialiased; }
+#page { width:640px; padding:24px 26px 22px; background:#fff; }
+.nw { white-space:nowrap; }
+.hd { display:flex; align-items:center; justify-content:space-between; }
+.hd b { font-size:20px; font-weight:700; }
+.lg { display:flex; gap:14px; font-size:14px; color:var(--ink-2); }
+.lg i { display:inline-block; width:12px; height:12px; border-radius:3px; margin-right:6px; vertical-align:-1px; }
+.row { margin-top:16px; padding-top:14px; border-top:1px solid var(--line); display:grid; grid-template-columns:160px 1fr 118px; column-gap:12px; align-items:center; }
+.row:first-of-type { border-top:none; }
+.n { font-size:16px; font-weight:700; line-height:1.35; }
+.n small { display:block; font-size:13px; font-weight:400; color:var(--ink-3); }
+.bars { display:flex; flex-direction:column; gap:7px; }
+.b { display:flex; align-items:center; gap:8px; font-size:14px; color:var(--ink-2); }
+.b span.k { width:30px; color:var(--ink-3); }
+.b .tr { flex:1; height:12px; border-radius:6px; background:#f2f3f5; position:relative; }
+.b .tr i { position:absolute; left:0; top:0; bottom:0; border-radius:6px; }
+.b .v { width:62px; text-align:right; font-weight:500; color:var(--ink); }
+.ch { justify-self:end; font-size:15px; font-weight:700; color:var(--c); background:var(--t); border-radius:999px; padding:3px 11px; }
+</style></head>
+<body><div id="page">
+<div class="hd"><b class="nw">版本质量：OS4 对比 OS3</b><div class="lg nw"><span><i style="background:var(--old)"></i>OS3</span><span><i style="background:var(--c)"></i>OS4</span></div></div>
+<div class="row"><div class="n nw">版本遗留问题<small>DI，TR6</small></div>
+  <div class="bars"><div class="b"><span class="k nw">OS3</span><span class="tr"><i style="width:100%;background:var(--old)"></i></span><span class="v nw">2860</span></div>
+  <div class="b"><span class="k nw">OS4</span><span class="tr"><i style="width:30.1%;background:var(--c)"></i></span><span class="v nw">860</span></div></div>
+  <div class="ch nw">少 70%</div></div>
+<div class="row"><div class="n nw">缺陷密度</div>
+  <div class="bars"><div class="b"><span class="k nw">OS3</span><span class="tr"><i style="width:100%;background:var(--old)"></i></span><span class="v nw">19.3</span></div>
+  <div class="b"><span class="k nw">OS4</span><span class="tr"><i style="width:53.1%;background:var(--c)"></i></span><span class="v nw">10.24</span></div></div>
+  <div class="ch nw">降 46.9%</div></div>
+<div class="row"><div class="n nw">问题重开率</div>
+  <div class="bars"><div class="b"><span class="k nw">OS3</span><span class="tr"><i style="width:100%;background:var(--old)"></i></span><span class="v nw">9.78%</span></div>
+  <div class="b"><span class="k nw">OS4</span><span class="tr"><i style="width:57%;background:var(--c)"></i></span><span class="v nw">5.57%</span></div></div>
+  <div class="ch nw">降 43.1%</div></div>
+<div class="row"><div class="n nw">问题解决周期<small>全量，天</small></div>
+  <div class="bars"><div class="b"><span class="k nw">OS3</span><span class="tr"><i style="width:100%;background:var(--old)"></i></span><span class="v nw">20.05 天</span></div>
+  <div class="b"><span class="k nw">OS4</span><span class="tr"><i style="width:62.3%;background:var(--c)"></i></span><span class="v nw">12.5 天</span></div></div>
+  <div class="ch nw">缩短 37.7%</div></div>
+<div class="row"><div class="n nw">发布初期严重问题<small>解决率</small></div>
+  <div class="bars"><div class="b"><span class="k nw">OS3</span><span class="tr"><i style="width:87.5%;background:var(--old)"></i></span><span class="v nw">87.5%</span></div>
+  <div class="b"><span class="k nw">OS4</span><span class="tr"><i style="width:100%;background:var(--c)"></i></span><span class="v nw">100%</span></div></div>
+  <div class="ch nw">到 100%</div></div>
+</div></body></html>
