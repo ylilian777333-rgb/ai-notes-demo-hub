@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>一方应用体验赛道 · 组织战斗力 v13（缺陷密度按团队年终原稿 19.3 → 10.24）</title>
+<style>
+@font-face { font-family: "MiSans"; font-weight: 400; src: local("MiSans Regular"), local("MiSans-Regular"); }
+@font-face { font-family: "MiSans"; font-weight: 500; src: local("MiSans Medium"), local("MiSans-Medium"); }
+@font-face { font-family: "MiSans"; font-weight: 700; src: local("MiSans Bold"), local("MiSans-Bold"); }
+:root { --ink:#1f2329; --ink-2:#4e5969; --ink-3:#8f959e; --c:#2f6bff; --tile:#f4f6fa; --tile-c:#eef3ff; }
+* { box-sizing:border-box; margin:0; padding:0; }
+body { background:#fff; font-family:MiSans,"PingFang SC",sans-serif; color:var(--ink); -webkit-font-smoothing:antialiased; }
+#page { width:1200px; padding:28px 30px 30px; background:#fff; }
+.head { font-size:21px; font-weight:700; line-height:1.4; color:var(--ink); margin-bottom:20px; }
+.m { display:grid; grid-template-columns:110px repeat(3, 1fr); column-gap:40px; row-gap:12px; }
+.role { padding:0 4px 2px; min-width:0; }
+.name { font-size:24px; font-weight:700; line-height:1.3; color:var(--c); white-space:nowrap; }
+.who { margin-top:4px; font-size:16px; line-height:1.45; color:var(--ink-3); white-space:nowrap; }
+.lab { display:flex; align-items:center; font-size:17px; font-weight:700; color:var(--ink-2); white-space:nowrap; padding-left:2px; }
+.card { min-width:0; background:var(--tile); border-radius:14px; padding:16px 14px 16px 16px; }
+.card.y27 { background:var(--tile-c); }
+.li { font-size:17px; line-height:1.5; padding-left:12px; position:relative; white-space:nowrap; }
+.li + .li { margin-top:6px; }
+.li::before { content:""; position:absolute; left:0; top:11px; width:6px; height:6px; border-radius:50%; background:var(--c); }
+.t { font-size:17px; line-height:1.5; white-space:nowrap; }
+.d { font-size:17px; font-weight:700; line-height:1.5; color:var(--ink); white-space:nowrap; margin-bottom:4px; }
+.no { display:inline-block; width:30px; height:30px; border-radius:50%; background:var(--c); color:#fff; font-size:17px; font-weight:700; line-height:30px; text-align:center; margin-right:10px; vertical-align:3px; }
+.name { display:flex; align-items:center; }
+.role { position:relative; }
+.role.arr::after { content:"→"; position:absolute; right:-31px; top:2px; font-size:26px; font-weight:700; color:var(--c); }
+</style>
+</head>
+<body>
+<div id="page">
+  <div class="m">
+    <div></div>
+    <div class="role arr"><div class="name"><span class="no">1</span>需求验证</div><div class="who">定需求</div></div>
+    <div class="role arr"><div class="name"><span class="no">2</span>研发攻关</div><div class="who">做出来</div></div>
+    <div class="role"><div class="name"><span class="no">3</span>敏捷交付</div><div class="who">交出去</div></div>
+
+    <div class="lab">今年练出来的</div>
+    <div class="card"><div class="li">评审现场用手机演示 Demo</div><div class="li">下半年做了 75 个 Demo</div></div>
+    <div class="card"><div class="li">虚拟小组带 30+ 业务一起改</div><div class="li">74 个工具接入小爱</div></div>
+    <div class="card"><div class="li">缺陷密度 19.3 → 10.24</div><div class="li">发版时未解决的问题少 70%</div></div>
+
+    <div class="lab">2027 年要做到</div>
+    <div class="card y27"><div class="li">需求都先经用户验证再进版本</div><div class="li">上线后跟踪用户真实使用</div></div>
+    <div class="card y27"><div class="li">代码 100% 经 AI 审查</div><div class="li">AI 分析问题准确率 80%</div></div>
+    <div class="card y27"><div class="li">提测前发现的问题占比到 50%</div><div class="li">AI 功能测试 2 周 → 2–3 天</div></div>
+  </div>
+</div>
+</body>
+</html>
