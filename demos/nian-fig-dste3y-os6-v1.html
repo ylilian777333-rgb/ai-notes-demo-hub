@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>一方应用体验赛道 · OS6（2028）要做到的事 v1</title><style>
+@font-face { font-family: "MiSans"; font-weight: 400; src: local("MiSans Regular"), local("MiSans-Regular"); }
+@font-face { font-family: "MiSans"; font-weight: 500; src: local("MiSans Medium"), local("MiSans-Medium"); }
+@font-face { font-family: "MiSans"; font-weight: 700; src: local("MiSans Bold"), local("MiSans-Bold"); }
+:root { --ink:#1f2329; --ink-2:#4e5969; --c1:#2f6bff; --c2:#13a397; --c3:#7a5cff; --c4:#ff8a3d; }
+* { box-sizing:border-box; margin:0; padding:0; }
+body { background:#fff; font-family:MiSans,"PingFang SC",sans-serif; color:var(--ink); -webkit-font-smoothing:antialiased; }
+#page { width:1200px; padding:26px 28px 28px; background:#fff; }
+.nw { white-space:nowrap; }
+.row { display:grid; grid-template-columns:repeat(4, 1fr); column-gap:14px; }
+.card { min-width:0; background:#f5f7fa; border-radius:14px; padding:20px 18px 20px; }
+.tag { font-size:16px; font-weight:500; color:var(--c); }
+.ttl { margin-top:4px; font-size:22px; font-weight:700; line-height:1.35; color:var(--ink); }
+.ls { margin-top:14px; }
+.li { position:relative; padding-left:14px; font-size:17px; line-height:1.5; color:var(--ink); }
+.li + .li { margin-top:9px; }
+.li::before { content:""; position:absolute; left:0; top:10px; width:6px; height:6px; border-radius:50%; background:var(--c); }
+</style></head>
+<body><div id="page"><div class="row">
+  <div class="card" style="--c:var(--c1)"><div class="tag nw">稳定流畅</div><div class="ttl nw">老用户也越用越顺</div>
+    <div class="ls"><div class="li nw">老机升级后不变慢</div><div class="li nw">换新机数据搬得全、失败少</div><div class="li nw">中低端机上新功能同样流畅</div></div></div>
+  <div class="card" style="--c:var(--c2)"><div class="tag nw">易用</div><div class="ttl nw">要找的一次找到</div>
+    <div class="ls"><div class="li nw">设置菜单重新梳理</div><div class="li nw">短信按商户聚拢</div><div class="li nw">门店演示覆盖全品类</div></div></div>
+  <div class="card" style="--c:var(--c3)"><div class="tag nw">AI 竞争力</div><div class="ttl nw">替用户安排下一步</div>
+    <div class="ls"><div class="li nw">日程冲突给出调整方案</div><div class="li nw">说出问题就能排查、改好</div><div class="li nw">骚扰电话由 AI 先接</div></div></div>
+  <div class="card" style="--c:var(--c4)"><div class="tag nw">海外</div><div class="ttl nw">常用功能同样好用</div>
+    <div class="ls"><div class="li nw">出行助手上线国际版</div><div class="li nw">骚扰拦截能力上到海外</div><div class="li nw">国内的 AI 能力复用过去</div></div></div>
+</div></div></body></html>
