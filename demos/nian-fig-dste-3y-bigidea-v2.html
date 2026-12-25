@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>一方应用体验赛道 · 三年应对大思路 v2</title><style>
+@font-face { font-family: "MiSans"; font-weight: 400; src: local("MiSans Regular"), local("MiSans-Regular"); }
+@font-face { font-family: "MiSans"; font-weight: 500; src: local("MiSans Medium"), local("MiSans-Medium"); }
+@font-face { font-family: "MiSans"; font-weight: 700; src: local("MiSans Bold"), local("MiSans-Bold"); }
+* { box-sizing:border-box; margin:0; padding:0; }
+body { background:#fff; font-family:MiSans,"PingFang SC",sans-serif; color:#1f2329; -webkit-font-smoothing:antialiased; }
+#page { width:1200px; padding:30px 34px 34px; background:#fff; }
+h1 { font-size:34px; font-weight:700; line-height:1.3; }
+.kick { margin-top:8px; font-size:17px; color:#8f959e; font-weight:500; }
+.nw { white-space:nowrap; }
+.sect { margin-top:14px; font-size:15px; font-weight:700; color:#8f959e; }
+
+.mainline { display:flex; align-items:center; gap:16px; padding:16px 20px; border-radius:12px; background:#f5f7fb; border:1px solid #e5e6eb; }
+.ml-from { font-size:22px; font-weight:700; color:#4e5969; background:#fff; border:1px solid #d9dde3; border-radius:10px; padding:8px 20px; }
+.ml-arrow { font-size:30px; color:#2f6bff; font-weight:700; }
+.ml-to { font-size:22px; font-weight:700; color:#fff; background:#2f6bff; border-radius:10px; padding:8px 20px; }
+.ml-note { margin-left:auto; font-size:14px; line-height:1.5; color:#8f959e; text-align:right; }
+
+table.mat { width:100%; border-collapse:separate; border-spacing:0; margin-top:10px; border:1px solid #e5e6eb; border-radius:12px; overflow:hidden; table-layout:fixed; }
+table.mat th { font-weight:700; text-align:left; padding:12px 14px; background:#eef3ff; border-left:1px solid #dde5f7; }
+table.mat th:first-child { border-left:none; }
+th.corner { background:#f6f7f9; font-size:14.5px; color:#8f959e; font-weight:700; }
+.th-yr { font-size:14px; font-weight:700; color:#2f6bff; letter-spacing:.3px; }
+.th-nm { display:block; margin-top:3px; font-size:19px; font-weight:700; color:#1f2329; }
+td.rl { width:196px; padding:13px 14px; background:#f6f7f9; vertical-align:middle; border-top:1px solid #e5e6eb; }
+td.rl b { display:block; font-size:18px; font-weight:700; }
+td.rl span { display:block; margin-top:3px; font-size:14px; color:#8f959e; line-height:1.35; }
+td.cell { padding:13px 14px; font-size:16px; line-height:1.45; vertical-align:middle; border-top:1px solid #e5e6eb; border-left:1px solid #e5e6eb; color:#1f2329; }
+td.big { padding:13px 16px; font-size:19px; line-height:1.5; font-weight:700; color:#fff; background:#2f6bff; border-top:1px solid #2f6bff; border-left:1px solid #2f6bff; vertical-align:middle; }
+td.big span { display:block; margin-top:4px; font-size:15px; font-weight:500; color:#dbe6ff; }
+.c1 { color:#2f6bff; } .c2 { color:#0ea5a0; } .c3 { color:#7a5cff; }
+tr.y27 td.cell { background:#fbfcff; }
+tr.y28 td.cell { background:#f2f6ff; }
+td.v27 { font-weight:500; }
+td.v28 { font-weight:700; }
+
+.method { display:grid; grid-template-columns:1fr 22px 1fr 22px 1fr; column-gap:4px; }
+.mp { border-radius:10px; background:#eef3ff; padding:12px 16px; }
+.mp b { display:block; font-size:16px; color:#2f6bff; }
+.mp span { display:block; margin-top:3px; font-size:15px; line-height:1.45; color:#4e5969; }
+.marr { display:flex; align-items:center; justify-content:center; font-size:22px; color:#a9b6cf; }
+.foot { margin-top:12px; font-size:13px; color:#b3bdd1; }
+</style></head>
+<body><div id="page">
+<h1>三年应对 · 大思路</h1>
+<div class="kick nw">一条主线 · 三个方向 · 三个台阶 · 一个方法</div>
+
+<div class="sect">一条主线</div>
+<div class="mainline">
+  <div class="ml-from nw">用户打开的应用</div>
+  <div class="ml-arrow">→</div>
+  <div class="ml-to nw">系统调用、主动服务的能力</div>
+  <div class="ml-note nw">一方应用是整机体验的基本盘<br>也是超级小爱做深一方体验的载体</div>
+</div>
+
+<div class="sect">三个台阶 · 三个方向，逐年的目标值</div>
+<table class="mat">
+  <colgroup><col style="width:196px"><col><col><col style="width:250px"></colgroup>
+  <tr>
+    <th class="corner">方向 ＼ 年份</th>
+    <th><span class="th-yr nw">2027 · OS5</span></th>
+    <th><span class="th-yr nw">2028 · OS6</span></th>
+    <th><span class="th-yr nw">2029</span></th>
+  </tr>
+  <tr class="y27">
+    <td class="rl"><b class="c1">稳定流畅</b><span>全机型一样流畅</span></td>
+    <td class="cell v27">中低端整机流畅到第 2</td>
+    <td class="cell v28">换机接入率 95%</td>
+    <td class="big" rowspan="3">满意度安卓第一<span>一方 Agent 用的人多、用得好</span></td>
+  </tr>
+  <tr class="y28">
+    <td class="rl"><b class="c2">易用</b><span>满意度低的应用追上来</span></td>
+    <td class="cell v27">日历、天气第 1，电话、设置第 3</td>
+    <td class="cell v28">电话、设置到第 2</td>
+  </tr>
+  <tr>
+    <td class="rl"><b class="c3">AI 竞争力</b><span>从被动调用到主动服务</span></td>
+    <td class="cell v27">三个 Agent 一期上线</td>
+    <td class="cell v28">从到点提醒到主动安排</td>
+  </tr>
+</table>
+
+<div class="sect">一个方法 · 端到端体验闭环，三年不变</div>
+<div class="method">
+  <div class="mp"><b>立项</b><span>按用户任务定目标，不按功能清单</span></div>
+  <div class="marr">→</div>
+  <div class="mp"><b>研发</b><span>全机型一套标准，中低端单独定、单独监控</span></div>
+  <div class="marr">→</div>
+  <div class="mp"><b>上线后</b><span>跟到用户真实使用效果，问题先于用户发现</span></div>
+</div>
+</div></body></html>
