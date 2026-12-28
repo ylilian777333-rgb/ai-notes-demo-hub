@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>一方应用体验赛道 · 赛道范围</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:#F6F8FC}
+body{width:1920px;transform-origin:top left;background:#F6F8FC;font-family:"PingFang SC","Hiragino Sans GB",sans-serif;color:#1F2A3D;padding:56px 80px 64px}
+h1{text-align:center;font-size:50px;font-weight:800;letter-spacing:2px;margin-bottom:12px}
+.sub{text-align:center;font-size:22px;color:#5B6B82;margin-bottom:36px}
+.row{display:flex;gap:24px}
+.label{width:150px;flex:none;display:flex;flex-direction:column;justify-content:center;font-size:22px;font-weight:700;color:#33415A}
+.label small{font-size:15px;font-weight:400;color:#7A889C;margin-top:4px}
+.col{flex:1}
+
+/* 子赛道配色：紫 / 蓝 / 绿 / 青 */
+.purple{--c:#7B61D9;--bg:#F1EDFD;--bd:#CFC3F5;--soft:#E6DFFB}
+.blue  {--c:#2F7BEA;--bg:#EAF2FE;--bd:#BCD5FA;--soft:#DCE9FD}
+.green {--c:#1FA971;--bg:#E8F7F0;--bd:#B5E3CE;--soft:#D6F1E4}
+.teal  {--c:#0E9BB5;--bg:#E6F6F9;--bd:#AEE0EA;--soft:#D2EFF4}
+
+/* 用户旅程 */
+.journey{position:relative;margin-bottom:18px}
+.journey .line{position:absolute;left:0;right:0;top:50%;height:4px;margin-top:-2px;border-radius:2px;
+  background:linear-gradient(90deg,#7B61D9,#2F7BEA,#1FA971,#0E9BB5)}
+.journey .line:after{content:"";position:absolute;right:-14px;top:-8px;border-left:18px solid #0E9BB5;border-top:10px solid transparent;border-bottom:10px solid transparent}
+.journey .stops{position:relative;display:flex;gap:24px}
+.stop{flex:1;display:flex;justify-content:center}
+.stop span{background:#fff;border:2px solid var(--c);color:var(--c);font-size:20px;font-weight:700;padding:8px 22px;border-radius:999px;box-shadow:0 2px 8px rgba(31,42,61,.06)}
+.stop span i{font-style:normal;font-weight:400;color:#5B6B82;margin-left:8px;font-size:17px}
+
+.head{background:var(--c);color:#fff;border-radius:14px;padding:20px 18px;text-align:center}
+.head b{font-size:30px;display:block;margin-bottom:8px}
+.head span{font-size:17px;line-height:1.5;opacity:.92}
+
+.apps{background:var(--bg);border:2px solid var(--bd);border-radius:14px;display:grid;grid-template-columns:1fr 1fr;grid-auto-rows:52px;align-content:center;gap:10px;padding:16px;min-height:220px}
+.chip{background:#fff;border:1.5px solid var(--bd);border-radius:8px;font-size:20px;display:flex;align-items:center;justify-content:center;color:#2A364A}
+
+.agent{background:var(--soft);border:2px solid var(--c);border-radius:12px;padding:14px;text-align:center;font-size:21px;font-weight:700;color:var(--c)}
+.agent small{display:block;font-size:15px;font-weight:400;color:#4E5D73;margin-top:4px}
+.agent.none{background:#fff;border:2px dashed var(--bd);color:#8A97AA;font-weight:400}
+
+.band{border-radius:14px;padding:24px 40px;display:flex;align-items:center;margin-top:16px}
+.band .t{font-size:24px;font-weight:700;width:230px;flex:none}
+.band .i{flex:1;display:flex;justify-content:center}
+.band .i span{font-size:22px;font-weight:700;padding:8px 22px;border-radius:10px;background:#fff}
+.out{background:#EEF1FB;border:2px solid #C9D2EE}
+.out .t{color:#4A5BA8}
+.out .i span{color:#4A5BA8;border:1.5px solid #C9D2EE}
+.base{background:#EAF0F7;border:2px solid #C6D3E3}
+.base .t{color:#3D5675}
+.base .i span{color:#3D5675;border:1.5px solid #C6D3E3}
+</style></head><body>
+
+<h1>一方应用体验赛道 · 赛道范围</h1>
+<div class="sub">四个子赛道，各自负责用户和手机在一起的一段事：从门店试机、开箱换机，到每天用、用久了</div>
+
+<div class="row">
+  <div class="label">用户旅程</div>
+  <div class="col journey">
+    <div class="line"></div>
+    <div class="stops">
+      <div class="stop purple"><span>买之前<i>门店试机</i></span></div>
+      <div class="stop blue"><span>拿到新机 · 用久了<i>开箱换机、更新</i></span></div>
+      <div class="stop green"><span>每天用<i>闹钟、日程、出行</i></span></div>
+      <div class="stop teal"><span>每天用<i>电话、短信</i></span></div>
+    </div>
+  </div>
+</div>
+
+<div class="row">
+  <div class="label">子赛道<small>赛道定义</small></div>
+  <div class="col head purple"><b>门店演示</b><span>顾客在门店上手后的软件体验：卖点展示、功能体验、演示机管理</span></div>
+  <div class="col head blue"><b>设备管理</b><span>开箱体验（引导、换机、更新），符合多品牌习惯的偏好设置</span></div>
+  <div class="col head green"><b>日程出行</b><span>计划做的事的创建、查看、管理和提醒；出行途中的行程和天气</span></div>
+  <div class="col head teal"><b>通讯</b><span>让用户联系得上，来电看得清、不被打扰</span></div>
+</div>
+
+<div class="row" style="margin-top:14px">
+  <div class="label">一方应用<small>应用和业务</small></div>
+  <div class="col apps purple"><div class="chip">演示桌面</div><div class="chip">MiShow</div><div class="chip" style="grid-column:span 2">演示机管理</div></div>
+  <div class="col apps blue"><div class="chip">开机引导</div><div class="chip">小米换机</div><div class="chip">系统设置</div><div class="chip">系统更新</div><div class="chip">无障碍</div><div class="chip">10 个小工具</div></div>
+  <div class="col apps green"><div class="chip">时钟</div><div class="chip">日历</div><div class="chip">天气</div><div class="chip">出行助手</div></div>
+  <div class="col apps teal"><div class="chip">电话</div><div class="chip">短信</div><div class="chip">联系人</div><div class="chip">黄页</div></div>
+</div>
+
+<div class="row" style="margin-top:14px">
+  <div class="label">2027 落地<small>一方 Agent 和新体验</small></div>
+  <div class="col agent purple">MiShow 互动引导<small>顾客自己上手试卖点</small></div>
+  <div class="col agent blue">设备管理 Agent<small>设置 AI 搜索、功能问答</small></div>
+  <div class="col agent green">日程出行 Agent<small>行程自动进日历、到点提醒</small></div>
+  <div class="col agent teal">通讯 Agent<small>通话摘要、黄页反查</small></div>
+</div>
+
+<div class="row">
+  <div class="label"></div>
+  <div class="col">
+    <div class="band out" style="margin-top:24px"><div class="t">能力出口</div><div class="i"><span>App 内</span></div><div class="i"><span>超级小爱</span></div><div class="i"><span>Launcher · 建议卡</span></div><div class="i"><span>锁屏 · 超级岛</span></div></div>
+    <div class="band base"><div class="t">体验基座</div><div class="i"><span>稳定</span></div><div class="i"><span>流畅</span></div><div class="i"><span>内存</span></div><div class="i"><span>美学一致</span></div><div class="i"><span>中低端</span></div></div>
+  </div>
+</div>
+
+<script>
+function fitScale(){var k=Math.min(1,window.innerWidth/1920);document.body.style.transform="scale("+k+")";document.documentElement.style.height=(document.body.scrollHeight*k)+"px";document.documentElement.style.overflowX="hidden"}
+window.addEventListener("resize",fitScale);fitScale();
+</script>
+</body></html>
