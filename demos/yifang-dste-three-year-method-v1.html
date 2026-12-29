@@ -1,0 +1,40 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><title>一方应用 DSTE · 三年战略方向 v1</title><style>
+@font-face { font-family: "MiSans"; font-weight: 400; src: local("MiSans Regular"), local("MiSans-Regular"); }
+@font-face { font-family: "MiSans"; font-weight: 500; src: local("MiSans Medium"), local("MiSans-Medium"); }
+@font-face { font-family: "MiSans"; font-weight: 700; src: local("MiSans Bold"), local("MiSans-Bold"); }
+:root { --blue:#2f6bff; --blue2:#1f5de8; --tint:#edf3ff; --tint2:#f4f7ff; --gray:#f4f6f9; --ink:#1f2329; --ink2:#4e5969; --ink3:#8f959e; }
+* { box-sizing:border-box; margin:0; padding:0; }
+body { background:#fff; font-family:MiSans,"PingFang SC",sans-serif; color:var(--ink); -webkit-font-smoothing:antialiased; }
+#page { width:1200px; padding:30px 34px 34px; background:#fff; }
+.lead { padding:18px 22px; border-radius:14px; background:var(--tint); color:var(--blue2); font-size:20px; line-height:1.55; font-weight:700; }
+.label { font-size:15px; color:var(--blue); font-weight:700; letter-spacing:.5px; }
+.ttl { margin-top:6px; font-size:23px; line-height:1.35; font-weight:700; }
+.txt { margin-top:9px; font-size:17px; line-height:1.55; color:var(--ink2); }
+.dot { position:relative; padding-left:14px; }
+.dot:before { content:""; position:absolute; left:0; top:10px; width:6px; height:6px; border-radius:50%; background:var(--blue); }
+.small { font-size:15.5px; line-height:1.5; color:var(--ink2); }
+
+.dirs { margin-top:16px; display:grid; grid-template-columns:repeat(3,1fr); gap:14px; }
+.dir { padding:20px; border-radius:16px; background:var(--gray); }
+.dir.hot { background:var(--tint2); }
+.dir .ttl { min-height:62px; }
+.rule { margin-top:13px; padding:11px 13px; border-radius:10px; background:#fff; }
+.rule b { display:block; color:var(--blue2); font-size:16px; }
+.rule span { display:block; margin-top:4px; color:var(--ink2); font-size:15.5px; line-height:1.45; }
+.layer { margin-top:14px; display:grid; grid-template-columns:124px 1fr; gap:9px; align-items:stretch; }
+.lname { display:flex; align-items:center; justify-content:flex-end; padding-right:14px; color:var(--ink3); font-size:16px; font-weight:700; }
+.band { display:grid; grid-template-columns:repeat(4,1fr); gap:8px; padding:12px; border-radius:13px; background:var(--tint); }
+.band.three { grid-template-columns:repeat(3,1fr); }
+.band div { padding:10px 12px; border-radius:9px; background:#fff; }
+.band b { display:block; color:var(--blue2); font-size:16px; }
+.band span { display:block; margin-top:3px; color:var(--ink2); font-size:14.5px; line-height:1.4; }
+</style></head><body><div id="page">
+<div class="lead">三年方向写长期不变的选择方法，具体应用、版本、目标值和人月放到 OS5、OS6；技术和工作方式横向支撑三个方向。</div>
+<div class="dirs">
+  <div class="dir"><div class="label">稳定流畅</div><div class="ttl">全机型同一目标<br>中低端和老机优先</div><div class="rule"><b>全机型</b><span>中低端单独定资源与稳定标准，新功能先跑通再上。</span></div><div class="rule"><b>关键任务</b><span>出错会立即影响用户的任务单独定结果指标。</span></div><div class="rule"><b>维护范围</b><span>其余应用按统一标准维护，不平均投入。</span></div></div>
+  <div class="dir"><div class="label">易用</div><div class="ttl">按任务频次、操作成本<br>和满意度差距排优先级</div><div class="rule"><b>优先级</b><span>先改高频、步骤多、反馈多、竞争差距大的任务。</span></div><div class="rule"><b>跨应用</b><span>一个用户任务涉及多个应用时，作为一件事一起改。</span></div><div class="rule"><b>维护范围</b><span>满意度相对高的应用只修反馈最多的问题。</span></div></div>
+  <div class="dir hot"><div class="label">AI 竞争力</div><div class="ttl">只做一方有优势的任务<br>结果可信后再扩大</div><div class="rule"><b>选择标准</b><span>用户需求明确，一方数据和系统触点有优势。</span></div><div class="rule"><b>可信结果</b><span>来源可查、结果可验证、支持确认修改。</span></div><div class="rule"><b>扩大顺序</b><span>先保证 App 与 Agent 一致，再逐步主动提醒和安排。</span></div></div>
+</div>
+<div class="layer"><div class="lname">技术路线</div><div class="band"><div><b>资源标准</b><span>按机型适配</span></div><div><b>端云适配</b><span>摘要识别本地完成</span></div><div><b>状态一致</b><span>App 与 Agent 同步</span></div><div><b>质量内建</b><span>离线评测与线上监控</span></div></div></div>
+<div class="layer"><div class="lname">工作方式</div><div class="band three"><div><b>立项</b><span>按用户任务定目标</span></div><div><b>研发</b><span>中低端和 AI 效果提前验证</span></div><div><b>上线后</b><span>跟到真实使用结果</span></div></div></div>
+</div></body></html>

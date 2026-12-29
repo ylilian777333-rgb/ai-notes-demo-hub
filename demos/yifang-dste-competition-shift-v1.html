@@ -1,0 +1,49 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><title>一方应用 DSTE · 竞争变化 v1</title><style>
+@font-face { font-family: "MiSans"; font-weight: 400; src: local("MiSans Regular"), local("MiSans-Regular"); }
+@font-face { font-family: "MiSans"; font-weight: 500; src: local("MiSans Medium"), local("MiSans-Medium"); }
+@font-face { font-family: "MiSans"; font-weight: 700; src: local("MiSans Bold"), local("MiSans-Bold"); }
+:root { --blue:#2f6bff; --blue2:#1f5de8; --tint:#edf3ff; --tint2:#f4f7ff; --gray:#f4f6f9; --ink:#1f2329; --ink2:#4e5969; --ink3:#8f959e; }
+* { box-sizing:border-box; margin:0; padding:0; }
+body { background:#fff; font-family:MiSans,"PingFang SC",sans-serif; color:var(--ink); -webkit-font-smoothing:antialiased; }
+#page { width:1200px; padding:30px 34px 34px; background:#fff; }
+.lead { padding:18px 22px; border-radius:14px; background:var(--tint); color:var(--blue2); font-size:20px; line-height:1.55; font-weight:700; }
+.label { font-size:15px; color:var(--blue); font-weight:700; letter-spacing:.5px; }
+.ttl { margin-top:6px; font-size:23px; line-height:1.35; font-weight:700; }
+.txt { margin-top:9px; font-size:17px; line-height:1.55; color:var(--ink2); }
+.dot { position:relative; padding-left:14px; }
+.dot:before { content:""; position:absolute; left:0; top:10px; width:6px; height:6px; border-radius:50%; background:var(--blue); }
+.small { font-size:15.5px; line-height:1.5; color:var(--ink2); }
+
+.path { margin-top:16px; display:grid; grid-template-columns:repeat(3,1fr); gap:14px; }
+.step { padding:20px; min-height:146px; border-radius:15px; background:var(--gray); }
+.step.hot { background:var(--tint2); }
+.step b { display:block; margin-top:5px; font-size:22px; }
+.step span { display:block; margin-top:7px; font-size:16px; line-height:1.5; color:var(--ink2); }
+.vendors { margin-top:14px; display:grid; grid-template-columns:repeat(6,1fr); gap:8px; }
+.vendor { padding:11px 8px; border-radius:10px; background:var(--tint); text-align:center; }
+.vendor b { font-size:16px; color:var(--blue2); }
+.vendor span { display:block; margin-top:3px; font-size:13.5px; color:var(--ink2); }
+.judgement { margin-top:14px; display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+.judgement div { padding:15px 17px; border-radius:12px; background:var(--gray); }
+.judgement b { color:var(--blue2); font-size:17px; }
+.judgement span { display:block; margin-top:4px; font-size:15.5px; line-height:1.45; color:var(--ink2); }
+</style></head><body><div id="page">
+<div class="lead">六家新系统的具体功能不同，但共同变化一致：助手升级成 Agent，系统能力可被调用，服务从被动响应逐步走向主动。</div>
+<div class="path">
+  <div class="step"><div class="label">共同变化 1</div><b>助手升级成系统级 Agent</b><span>从回答问题，扩展到调用系统能力、完成多步骤任务。</span></div>
+  <div class="step hot"><div class="label">共同变化 2</div><b>系统能力变成可调用服务</b><span>设置、日程、通话等能力，不再只存在于 App 页面里。</span></div>
+  <div class="step"><div class="label">共同变化 3</div><b>由被动响应走向主动服务</b><span>结合个人数据和当前场景，提前给出信息和下一步操作。</span></div>
+</div>
+<div class="vendors">
+  <div class="vendor"><b>苹果</b><span>Siri · 跨应用执行</span></div>
+  <div class="vendor"><b>华为</b><span>小艺 · 系统能力调用</span></div>
+  <div class="vendor"><b>三星</b><span>Bixby · 设备 Agent</span></div>
+  <div class="vendor"><b>荣耀</b><span>YOYO · 长任务执行</span></div>
+  <div class="vendor"><b>OPPO</b><span>小布 · 主动建议</span></div>
+  <div class="vendor"><b>vivo</b><span>小 V · 原子能力调用</span></div>
+</div>
+<div class="judgement">
+  <div><b>我们的判断</b><span>单点 AI 功能会快速趋同，差异来自一方数据、系统触点和可信结果。</span></div>
+  <div><b>当前差距</b><span>三个明星场景与六家主攻方向高度重合，但我们的交付时间更晚，必须集中资源缩短时间差。</span></div>
+</div>
+</div></body></html>

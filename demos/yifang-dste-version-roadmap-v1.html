@@ -1,0 +1,61 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><title>一方应用 DSTE · OS5/OS6 路线图 v1</title><style>
+@font-face { font-family: "MiSans"; font-weight: 400; src: local("MiSans Regular"), local("MiSans-Regular"); }
+@font-face { font-family: "MiSans"; font-weight: 500; src: local("MiSans Medium"), local("MiSans-Medium"); }
+@font-face { font-family: "MiSans"; font-weight: 700; src: local("MiSans Bold"), local("MiSans-Bold"); }
+:root { --blue:#2f6bff; --blue2:#1f5de8; --tint:#edf3ff; --tint2:#f4f7ff; --gray:#f4f6f9; --ink:#1f2329; --ink2:#4e5969; --ink3:#8f959e; }
+* { box-sizing:border-box; margin:0; padding:0; }
+body { background:#fff; font-family:MiSans,"PingFang SC",sans-serif; color:var(--ink); -webkit-font-smoothing:antialiased; }
+#page { width:1200px; padding:30px 34px 34px; background:#fff; }
+.lead { padding:18px 22px; border-radius:14px; background:var(--tint); color:var(--blue2); font-size:20px; line-height:1.55; font-weight:700; }
+.label { font-size:15px; color:var(--blue); font-weight:700; letter-spacing:.5px; }
+.ttl { margin-top:6px; font-size:23px; line-height:1.35; font-weight:700; }
+.txt { margin-top:9px; font-size:17px; line-height:1.55; color:var(--ink2); }
+.dot { position:relative; padding-left:14px; }
+.dot:before { content:""; position:absolute; left:0; top:10px; width:6px; height:6px; border-radius:50%; background:var(--blue); }
+.small { font-size:15.5px; line-height:1.5; color:var(--ink2); }
+
+.timeline { margin-top:16px; display:grid; grid-template-columns:115px repeat(4,1fr); gap:8px; }
+.head { padding:15px; border-radius:12px; background:var(--tint); }
+.head b { display:block; font-size:20px; color:var(--blue2); }
+.head span { display:block; margin-top:3px; font-size:14.5px; color:var(--ink2); }
+.rowlab { display:flex; align-items:center; justify-content:flex-end; padding-right:14px; color:var(--ink3); font-size:16px; font-weight:700; text-align:right; }
+.item { min-height:96px; padding:14px; border-radius:11px; background:var(--gray); }
+.item.hot { background:var(--tint2); }
+.item b { display:block; font-size:16.5px; }
+.item span { display:block; margin-top:5px; font-size:15px; line-height:1.45; color:var(--ink2); }
+.bottom { margin-top:14px; padding:15px 18px; border-radius:12px; background:var(--tint); font-size:16px; line-height:1.5; color:var(--blue2); font-weight:700; }
+</style></head><body><div id="page">
+<div class="lead">OS5 先解决中低端体验和三个明星场景，OS5.0.1 补齐能力；2027 年底启动 OS6，主动服务从提醒继续走向调整和执行。</div>
+<div class="timeline">
+  <div></div>
+  <div class="head"><b>OS4.2</b><span>2027 上半年</span></div>
+  <div class="head"><b>OS5.0</b><span>2027 主版本</span></div>
+  <div class="head"><b>OS5.0.1</b><span>2027 下半年</span></div>
+  <div class="head"><b>OS6</b><span>2027 预研 · 2028 交付</span></div>
+
+  <div class="rowlab">稳定流畅</div>
+  <div class="item"><b>关键问题治理</b><span>闹钟、提醒、换机、系统更新。</span></div>
+  <div class="item hot"><b>中低端整机到第 2</b><span>22 个降负载场景达标，老机升级不变慢。</span></div>
+  <div class="item"><b>继续补完整体验</b><span>演示机自动升级和还原，关键任务持续监控。</span></div>
+  <div class="item"><b>完整迁移与自动管理</b><span>微信记录迁移，授权 12 步减到 5 步。</span></div>
+
+  <div class="rowlab">易用</div>
+  <div class="item"><b>设置能力补齐</b><span>知识库和工具接入二期。</span></div>
+  <div class="item hot"><b>高频反馈优先改善</b><span>日历、天气、电话、设置；门店互动演示。</span></div>
+  <div class="item"><b>其余场景分批</b><span>有 UI 变化先交付，其余 OS5.X 分批。</span></div>
+  <div class="item"><b>操作继续减少</b><span>设置菜单重构，短信按商户聚合。</span></div>
+
+  <div class="rowlab">AI 竞争力</div>
+  <div class="item"><b>效果准备</b><span>设置搜索、出行识别、云端摘要。</span></div>
+  <div class="item hot"><b>三个明星场景一期</b><span>出行、通话、找功能。</span></div>
+  <div class="item"><b>补齐端侧与多入口</b><span>端侧摘要、黄页反查、三方 IM 接口。</span></div>
+  <div class="item"><b>由提醒走向主动安排</b><span>冲突调整、故障排查、AI 代接。</span></div>
+
+  <div class="rowlab">技术与生态</div>
+  <div class="item"><b>标准和评测</b><span>资源标准、离线评测、线上监控。</span></div>
+  <div class="item hot"><b>状态一致</b><span>App、Agent、锁屏和跨设备入口一致。</span></div>
+  <div class="item"><b>外部信息接入</b><span>行程与消息通过统一接口进入系统。</span></div>
+  <div class="item"><b>主动服务能力</b><span>准确、可查、可修改，再扩大自动执行。</span></div>
+</div>
+<div class="bottom">资源选择：先保证中低端和老机；易用按反馈、频次和竞争差距排序；AI 只围绕三个明星场景，其余需求延后。</div>
+</div></body></html>

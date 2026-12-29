@@ -1,0 +1,39 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><title>一方应用 DSTE · 洞察递进 v1</title><style>
+@font-face { font-family: "MiSans"; font-weight: 400; src: local("MiSans Regular"), local("MiSans-Regular"); }
+@font-face { font-family: "MiSans"; font-weight: 500; src: local("MiSans Medium"), local("MiSans-Medium"); }
+@font-face { font-family: "MiSans"; font-weight: 700; src: local("MiSans Bold"), local("MiSans-Bold"); }
+:root { --blue:#2f6bff; --blue2:#1f5de8; --tint:#edf3ff; --tint2:#f4f7ff; --gray:#f4f6f9; --ink:#1f2329; --ink2:#4e5969; --ink3:#8f959e; }
+* { box-sizing:border-box; margin:0; padding:0; }
+body { background:#fff; font-family:MiSans,"PingFang SC",sans-serif; color:var(--ink); -webkit-font-smoothing:antialiased; }
+#page { width:1200px; padding:30px 34px 34px; background:#fff; }
+.lead { padding:18px 22px; border-radius:14px; background:var(--tint); color:var(--blue2); font-size:20px; line-height:1.55; font-weight:700; }
+.label { font-size:15px; color:var(--blue); font-weight:700; letter-spacing:.5px; }
+.ttl { margin-top:6px; font-size:23px; line-height:1.35; font-weight:700; }
+.txt { margin-top:9px; font-size:17px; line-height:1.55; color:var(--ink2); }
+.dot { position:relative; padding-left:14px; }
+.dot:before { content:""; position:absolute; left:0; top:10px; width:6px; height:6px; border-radius:50%; background:var(--blue); }
+.small { font-size:15.5px; line-height:1.5; color:var(--ink2); }
+
+.steps { margin-top:16px; display:grid; grid-template-columns:repeat(4,1fr); gap:14px; }
+.card { position:relative; min-height:238px; padding:20px; border-radius:16px; background:var(--gray); }
+.card.hot { background:var(--tint2); }
+.card:not(:last-child):after { display:none; }
+.shift { margin-top:13px; padding:9px 12px; border-radius:10px; background:#fff; color:var(--blue2); font-size:17px; line-height:1.45; font-weight:700; }
+.choice { margin-top:16px; display:grid; grid-template-columns:repeat(3,1fr); gap:12px; }
+.pick { padding:15px 18px; border-radius:12px; background:var(--tint); }
+.pick b { display:block; font-size:19px; color:var(--blue2); }
+.pick span { display:block; margin-top:5px; font-size:16px; line-height:1.45; color:var(--ink2); }
+</style></head><body><div id="page">
+<div class="lead">四个变化逐层发生：用户先改变评价标准，入口随之变化；入口增加后，服务开始主动；主动服务继续扩大，又要求全机型稳定流畅。</div>
+<div class="steps">
+  <div class="card"><div class="label">01 · 用户评价标准</div><div class="ttl">从功能覆盖<br>到任务完成度</div><div class="shift">功能有没有 → 任务是否完成、操作是否更少</div><div class="txt">满意度最低的环节，集中在手动查找、判断和记录。</div></div>
+  <div class="card hot"><div class="label">02 · 任务入口</div><div class="ttl">从单一 App<br>到 App + Agent</div><div class="shift">逐个打开操作 → 直接表达意图</div><div class="txt">Agent 发起任务，App 继续负责查看和修改结果，两边状态一致。</div></div>
+  <div class="card"><div class="label">03 · 服务方式</div><div class="ttl">从被动响应<br>到主动服务</div><div class="shift">用户主动录入 → 系统自动收集、提醒</div><div class="txt">系统代为判断越多，结果准确、来源可查、可确认修改越重要。</div></div>
+  <div class="card hot"><div class="label">04 · 全机型约束</div><div class="ttl">从旗舰机 AI<br>到全机型 AI</div><div class="shift">能力叠加 → 功耗、散热、内存约束加剧</div><div class="txt">七成用户使用中低端机，全机型稳定流畅是一方应用 AI 化的前提。</div></div>
+</div>
+<div class="choice">
+  <div class="pick"><b>稳定流畅</b><span>全机型体验先达标，中低端和老机优先。</span></div>
+  <div class="pick"><b>易用</b><span>优先降低高频任务的查找、判断和记录成本。</span></div>
+  <div class="pick"><b>AI 竞争力</b><span>只做一方数据和系统触点有优势、结果可信的场景。</span></div>
+</div>
+</div></body></html>

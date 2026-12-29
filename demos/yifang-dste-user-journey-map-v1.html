@@ -1,0 +1,71 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><title>一方应用 DSTE · 用户旅程与战略选择 v1</title><style>
+@font-face { font-family: "MiSans"; font-weight: 400; src: local("MiSans Regular"), local("MiSans-Regular"); }
+@font-face { font-family: "MiSans"; font-weight: 500; src: local("MiSans Medium"), local("MiSans-Medium"); }
+@font-face { font-family: "MiSans"; font-weight: 700; src: local("MiSans Bold"), local("MiSans-Bold"); }
+:root { --blue:#2f6bff; --blue2:#1f5de8; --tint:#edf3ff; --tint2:#f4f7ff; --gray:#f4f6f9; --ink:#1f2329; --ink2:#4e5969; --ink3:#8f959e; }
+* { box-sizing:border-box; margin:0; padding:0; }
+body { background:#fff; font-family:MiSans,"PingFang SC",sans-serif; color:var(--ink); -webkit-font-smoothing:antialiased; }
+#page { width:1200px; padding:30px 34px 34px; background:#fff; }
+.lead { padding:18px 22px; border-radius:14px; background:var(--tint); color:var(--blue2); font-size:20px; line-height:1.55; font-weight:700; }
+.label { font-size:15px; color:var(--blue); font-weight:700; letter-spacing:.5px; }
+.ttl { margin-top:6px; font-size:23px; line-height:1.35; font-weight:700; }
+.txt { margin-top:9px; font-size:17px; line-height:1.55; color:var(--ink2); }
+.dot { position:relative; padding-left:14px; }
+.dot:before { content:""; position:absolute; left:0; top:10px; width:6px; height:6px; border-radius:50%; background:var(--blue); }
+.small { font-size:15.5px; line-height:1.5; color:var(--ink2); }
+
+.judge { margin-bottom:16px; }
+.map { display:grid; grid-template-columns:112px repeat(4,1fr); gap:8px; align-items:stretch; }
+.rowlab { display:flex; align-items:center; justify-content:flex-end; padding-right:14px; font-size:16px; line-height:1.35; color:var(--ink3); font-weight:700; text-align:right; }
+.cell { padding:15px 16px; border-radius:12px; background:var(--gray); min-height:78px; }
+.cell.hot { background:var(--tint2); }
+.stage { background:var(--tint); min-height:90px; }
+.stage .num { color:var(--blue); font-size:14px; font-weight:700; }
+.stage b { display:block; margin-top:4px; font-size:23px; }
+.stage span { display:block; margin-top:4px; font-size:16px; color:var(--ink2); }
+.cell b { display:block; font-size:17px; color:var(--ink); }
+.cell span { display:block; margin-top:5px; font-size:16px; line-height:1.45; color:var(--ink2); }
+.tags { margin-top:7px; display:flex; flex-wrap:wrap; gap:5px; }
+.tags i { padding:3px 8px; border-radius:999px; background:#fff; color:var(--blue2); font-size:13px; font-style:normal; font-weight:700; }
+.foot { margin-top:16px; display:grid; grid-template-columns:repeat(3,1fr); gap:10px; }
+.foot div { padding:13px 16px; background:var(--tint); border-radius:11px; font-size:16px; line-height:1.45; color:var(--ink2); }
+.foot b { color:var(--blue2); }
+</style></head><body><div id="page">
+<div class="lead judge">四个阶段都要做好，但资源不平均投入：稳定流畅覆盖完整用户旅程，易用聚焦高频且满意度差距大的环节，AI 只做一方有数据和系统触点优势的日常场景。</div>
+<div class="map">
+  <div class="rowlab"></div>
+  <div class="cell stage"><div class="num">01</div><b>买之前</b><span>门店试机</span></div>
+  <div class="cell stage"><div class="num">02</div><b>拿到新机</b><span>开机与换机</span></div>
+  <div class="cell stage hot"><div class="num">03</div><b>每天用</b><span>日程、通话、设置</span></div>
+  <div class="cell stage"><div class="num">04</div><b>用久了</b><span>系统更新与老化</span></div>
+
+  <div class="rowlab">用户要的<br>结果</div>
+  <div class="cell"><b>自己上手就能看懂卖点</b><span>演示机随时可用，互动过程顺畅。</span></div>
+  <div class="cell"><b>旧手机数据完整迁入</b><span>步骤少、速度快、迁移后直接可用。</span></div>
+  <div class="cell hot"><b>关键任务准确完成</b><span>操作更少，提醒及时，结果一致。</span></div>
+  <div class="cell"><b>升级后不变慢</b><span>老机继续稳定，更新一次完成。</span></div>
+
+  <div class="rowlab">当前主要<br>问题</div>
+  <div class="cell"><b>互动不足、状态不可控</b><span>演示内容靠店员讲，升级和还原依赖人工。</span></div>
+  <div class="cell"><b>数据不全、步骤多</b><span>微信记录迁移、授权步骤仍是主要问题。</span></div>
+  <div class="cell hot"><b>手动操作仍多</b><span>要自己找功能、判断来电、记录安排。</span></div>
+  <div class="cell"><b>中低端与老机更易下降</b><span>资源约束先暴露，升级后体验容易倒退。</span></div>
+
+  <div class="rowlab">三年重点</div>
+  <div class="cell"><div class="tags"><i>稳定流畅</i><i>易用</i></div><span>保证试机完成，减少店员依赖。</span></div>
+  <div class="cell"><div class="tags"><i>稳定流畅</i><i>易用</i></div><span>围绕完整迁移结果持续优化。</span></div>
+  <div class="cell hot"><div class="tags"><i>易用</i><i>AI 竞争力</i></div><span>减少操作，逐步转向主动服务。</span></div>
+  <div class="cell"><div class="tags"><i>稳定流畅</i></div><span>全机型标准一致，老机升级不倒退。</span></div>
+
+  <div class="rowlab">2027<br>先做</div>
+  <div class="cell"><b>互动演示 + 自动管理</b><span>核心新品至少 2 个互动演示。</span></div>
+  <div class="cell"><b>换机接入率到 90%</b><span>传输速度到 75MB/s。</span></div>
+  <div class="cell hot"><b>三个明星场景</b><span>出行、通话、找功能。</span></div>
+  <div class="cell"><b>更新后保持流畅</b><span>大版本升级率到 90%。</span></div>
+</div>
+<div class="foot">
+  <div><b>稳定流畅</b>：不是某一个应用的专项，而是四个阶段共同的基础要求。</div>
+  <div><b>易用</b>：不是平均改善，优先投向高频、操作多、满意度差距大的节点。</div>
+  <div><b>AI</b>：不是全旅程铺开，先集中在每天用、数据和系统入口有优势的场景。</div>
+</div>
+</div></body></html>
